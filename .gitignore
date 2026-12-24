@@ -1,0 +1,7 @@
+dist/
+node_modules/
+.openai/
+.env*
+static-src/guide.js
+static-src/guide.pdf
+static-src/guide-figures/

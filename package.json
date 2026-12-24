@@ -1,0 +1,1 @@
+{"name":"marketcraft","private":true,"type":"module","scripts":{"build":"python3 scripts/build-worker.py","dev":"node scripts/preview-worker.mjs"}}
