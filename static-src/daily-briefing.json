@@ -1,0 +1,44 @@
+{
+  "briefingDate": "2026-12-24",
+  "items": [
+    {
+      "category": "Technology",
+      "source": "Reuters",
+      "title": "Trump plans to sign tighter US AI-chip export restrictions",
+      "date": "2026-12-24T17:56:42Z",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "description": "President Trump said he intends to approve legislation limiting China's access to advanced American chips and semiconductor manufacturing equipment. The bill strengthens congressional oversight and would introduce tracking requirements. China warned it could respond, including through restrictions on rare-earth materials. The two countries had separately agreed to extend a tariff truce, but the chip measures fall outside that agreement. The law's implementation and the exact extent of any retaliation remain uncertain.",
+      "meaning": "An export control is a rule limiting who can buy a product abroad. For a chipmaker, restricting a large customer market can reduce potential sales while creating compliance costs. Suppliers and customers may have to redesign their supply chains or shift their investment toward domestic data centers. If retaliation affects rare earths, manufacturers could also face higher input costs. Neither outcome is guaranteed; implementation matters.",
+      "finance": "In a semiconductor DCF, test downside scenarios for unit sales, geographic revenue mix, gross margin and capital expenditure. Lower forecast free cash flow reduces intrinsic value, all else equal. A higher risk premium can also lower valuation.",
+      "watch": "The final implementation rules, export-license decisions, management guidance on China exposure, and any Chinese response.",
+      "interview": "How would you incorporate a chip export restriction into a five-year revenue forecast, rather than simply reducing the company's valuation multiple?",
+      "summaryType": "editorial"
+    },
+    {
+      "category": "Finance",
+      "source": "Reuters",
+      "title": "Stocks rise on the trade truce, but Treasury yields remain elevated",
+      "date": "2026-12-24T15:29:00Z",
+      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
+      "description": "US equities gained during Christmas Eve's shortened trading session after Washington and Beijing agreed to prolong their tariff-limiting arrangement. The macroeconomic picture was less reassuring: Reuters reported November core inflation at 3.4% and the ten-year Treasury yield around 5.03%. Investors continued weighing the possibility of tighter monetary policy and concerns about whether AI-infrastructure spending would generate enough cash to cover its financing costs.",
+      "meaning": "Stocks can rise because investors perceive less near-term trade risk while bond yields remain high because inflation has not subsided. Higher yields mean existing bond prices tend to fall and new borrowing becomes more expensive. A stock-market rally does not prove that the economy's financing conditions have improved. Also, thin holiday trading can exaggerate price movements.",
+      "finance": "The ten-year Treasury yield is often a reference point for the risk-free rate in a company's cost of equity. If risk-free rates rise, WACC can rise, making future cash flows worth less today. Highly leveraged borrowers may also face increased refinancing costs.",
+      "watch": "Upcoming inflation reports, Federal Reserve communication, bond yields and corporate credit spreads. Compare trading volume before interpreting holiday price moves.",
+      "interview": "Why might stocks rally on positive trade news even as bond yields rise? Explain the different information each asset class is pricing.",
+      "summaryType": "editorial"
+    },
+    {
+      "category": "Finance",
+      "source": "Commerce.com press release",
+      "title": "Haveli Investments agrees to take Commerce.com private for approximately $380 million in enterprise value",
+      "date": "2026-12-23T21:00:00Z",
+      "url": "https://www.commerce.com/press/commerce-to-be-acquired-by-haveli-investments-for-4-15-per-share-in-cash/",
+      "description": "Commerce.com announced a signed acquisition agreement with technology-focused private equity firm Haveli Investments. The proposed purchase is an all-cash deal with about $380 million of enterprise value. Shareholders would receive $4.15 per share, roughly 28% above the December 23 closing share price and 34% above the preceding 90 trading-day volume-weighted average. If completed, Commerce.com would no longer be publicly traded. The buyer intends to support the commerce software platform's growth.",
+      "meaning": "Private equity buyers seek to buy companies, improve cash generation and eventually sell or recapitalize them. The premium compensates shareholders for giving up ownership and the chance of future upside. An announced deal is not the same as a completed one. The cash consideration does not, by itself, reveal how much debt or sponsor equity Haveli will use.",
+      "finance": "This illustrates the difference between equity value and enterprise value. Price per share multiplied by diluted shares gives equity value; enterprise value also reflects debt, cash and other relevant claims. An LBO analysis would need financing terms, operating projections, leverage and an exit multiple before sponsor returns could be estimated.",
+      "watch": "Closing conditions, any disclosures about the financing mix, customer retention, recurring revenue growth and the target's operating margins.",
+      "interview": "If $4.15 represents a 28% premium, estimate the unaffected closing price. Answer: $4.15 ÷ 1.28 ≈ $3.24 per share.",
+      "summaryType": "editorial"
+    }
+  ]
+}
