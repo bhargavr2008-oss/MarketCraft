@@ -23,7 +23,7 @@ async function researchedBrief(){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),4500);
  try{const r=await fetch('https://raw.githubusercontent.com/bhargavr2008-oss/MarketCraft/main/static-src/daily-briefing.json',{signal:controller.signal,headers:{'Accept':'application/json'}});if(!r.ok)return null;const d=await r.json();if(!/^\d{4}-\d{2}-\d{2}$/.test(d.briefingDate)||!Array.isArray(d.items)||d.items.length<1||d.items.length>6||Date.now()-Date.parse(d.briefingDate)>48*3600000)return null;
  const items=d.items.filter(x=>['Technology','Finance'].includes(x.category)&&['source','title','date','description','meaning','finance','watch','interview'].every(k=>typeof x[k]==='string'&&x[k].length>0&&x[k].length<3500)&&/^https:\/\//i.test(x.url)&&Number.isFinite(Date.parse(x.date))).map(x=>({...x,summaryType:'editorial'}));
- return items.length?{items,briefingDate:d.briefingDate,fetchedAt:new Date().toISOString(),coverage:[...new Set(items.map(x=>x.category))]}:null;
+ return items.length?{items,briefingDate:d.briefingDate,marketPulse:d.marketPulse,fetchedAt:new Date().toISOString(),coverage:[...new Set(items.map(x=>x.category))]}:null;
  }catch{return null}finally{clearTimeout(timer)}
 }
 let lastBrief=null,lastTime=0;

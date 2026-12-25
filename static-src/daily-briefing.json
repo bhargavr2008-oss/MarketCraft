@@ -53,5 +53,175 @@
       "interview": "A hypothetical project expects a $100 million payment at the end of year one. At a 10% discount rate, its present value is $90.91 million. If delayed until the end of year two, it is $82.64 million. What explains the $8.27 million difference?",
       "summaryType": "editorial"
     }
-  ]
+  ],
+  "marketPulse": {
+    "date": "2026-12-25",
+    "status": "US stock and bond markets closed for Christmas. Equity figures use Thursday's shortened session; other assets and economic data have their own dates.",
+    "headline": "Stocks ended the holiday-shortened week higher; trade optimism helped, while inflation and elevated Treasury yields remain an important risk.",
+    "drivers": [
+      "The six-month US-China tariff truce extension helped ease near-term trade concerns. Chip-export restrictions are a separate source of uncertainty.",
+      "The S&P 500 rose 1.8% for the week; the December inflation report and recent Fed hike keep financing costs in focus.",
+      "VIX fell from 15.68 to 14.82. Lower implied volatility suggests calmer near-term expectations, not an absence of risk."
+    ],
+    "metrics": [
+      {
+        "group": "Equities",
+        "name": "S&P 500",
+        "value": "7,430.93",
+        "change": "+0.7%",
+        "asOf": "Dec 24 close",
+        "meaning": "Broad benchmark for large US companies.",
+        "source": "AP",
+        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+      },
+      {
+        "group": "Equities",
+        "name": "Nasdaq Composite",
+        "value": "25,187.15",
+        "change": "+0.6%",
+        "asOf": "Dec 24 close",
+        "meaning": "Technology-heavy equity benchmark.",
+        "source": "AP",
+        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+      },
+      {
+        "group": "Equities",
+        "name": "Dow Jones",
+        "value": "50,539.15",
+        "change": "+0.9%",
+        "asOf": "Dec 24 close",
+        "meaning": "30 major US blue-chip companies; price weighted.",
+        "source": "AP",
+        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+      },
+      {
+        "group": "Equities",
+        "name": "Russell 2000",
+        "value": "2,701.40",
+        "change": "+0.5%",
+        "asOf": "Dec 24 close",
+        "meaning": "Smaller US companies; sensitive to funding costs and domestic growth.",
+        "source": "AP",
+        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+      },
+      {
+        "group": "Rates & macro",
+        "name": "10-year Treasury",
+        "value": "5.04%",
+        "change": "",
+        "asOf": "Dec 24 Treasury daily rate",
+        "meaning": "Long-term borrowing benchmark; relevant to DCF discount rates.",
+        "source": "US Treasury",
+        "url": "https://home.treasury.gov/"
+      },
+      {
+        "group": "Rates & macro",
+        "name": "2-year Treasury",
+        "value": "4.85%",
+        "change": "",
+        "asOf": "Dec 24 Treasury daily rate",
+        "meaning": "Sensitive to expected near-term central bank policy.",
+        "source": "US Treasury",
+        "url": "https://home.treasury.gov/"
+      },
+      {
+        "group": "Rates & macro",
+        "name": "Fed funds target",
+        "value": "4.00–4.25%",
+        "change": "+25 bps at last meeting",
+        "asOf": "Dec 9 decision",
+        "meaning": "The policy range influences short-term financing costs.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
+      },
+      {
+        "group": "Rates & macro",
+        "name": "Core PCE inflation",
+        "value": "3.4% YoY",
+        "change": "+0.2% MoM",
+        "asOf": "November; released Dec 23",
+        "meaning": "Inflation excluding food and energy; one of the Fed's key signals.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      },
+      {
+        "group": "Risk & FX",
+        "name": "VIX",
+        "value": "14.82",
+        "change": "−5.48%",
+        "asOf": "Dec 24, 1:15 pm ET",
+        "meaning": "Option-implied expected volatility over about 30 days.",
+        "source": "Cboe",
+        "url": "https://www.cboe.com/data/quotes/vix/metrics/"
+      },
+      {
+        "group": "Risk & FX",
+        "name": "US dollar index",
+        "value": "106.07",
+        "change": "−0.26%",
+        "asOf": "Dec 24 Reuters report",
+        "meaning": "Tracks the dollar against a basket of major currencies; FX affects global earnings.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+      },
+      {
+        "group": "Commodities & crypto",
+        "name": "WTI crude",
+        "value": "$80.93/bbl",
+        "change": "−0.44%",
+        "asOf": "Dec 24 futures settlement",
+        "meaning": "US oil benchmark; affects energy producers and transport costs.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+      },
+      {
+        "group": "Commodities & crypto",
+        "name": "Brent crude",
+        "value": "$90.80/bbl",
+        "change": "+0.17%",
+        "asOf": "Dec 24 futures settlement",
+        "meaning": "Global oil benchmark; a supply and inflation signal.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+      },
+      {
+        "group": "Commodities & crypto",
+        "name": "Spot gold",
+        "value": "$3,641.19/oz",
+        "change": "+0.5%",
+        "asOf": "Dec 24, 13:17 UTC",
+        "meaning": "Non-yielding safe-haven asset; also sensitive to real yields and the dollar.",
+        "source": "Reuters via MarketScreener",
+        "url": "https://www.marketscreener.com/news/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns-ce7959dbd881f721"
+      },
+      {
+        "group": "Commodities & crypto",
+        "name": "Bitcoin",
+        "value": "Above $50,600",
+        "change": "Nearly +5% over 24h",
+        "asOf": "Dec 25 intraday high, reported 1:12 am ET",
+        "meaning": "Trades continuously; unlike US equities, it does not close for Christmas.",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+      }
+    ],
+    "watch": [
+      {
+        "date": "Dec 28",
+        "event": "US equity markets reopen; monitor market breadth and holiday liquidity.",
+        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+      },
+      {
+        "date": "Dec 30",
+        "event": "FOMC minutes: look for differences over the pace of 2027 rate hikes.",
+        "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/"
+      },
+      {
+        "date": "Jan 28, 2027",
+        "event": "December PCE report: compare core inflation to the previous month and expectations.",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      }
+    ],
+    "interview": "In 30 seconds: Stocks rose on reduced trade concerns, but the Fed remains focused on inflation. Explain why high Treasury yields could still pressure stock valuations. Then calculate the 10y–2y spread: 5.04% − 4.85% = 19 basis points."
+  }
 }
