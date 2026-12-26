@@ -1,67 +1,67 @@
 {
-  "briefingDate": "2026-12-25",
+  "briefingDate": "2026-12-26",
   "items": [
     {
       "category": "Technology",
-      "source": "Reuters",
-      "title": "SK Hynix commits $10 billion to an AI and semiconductor investment fund",
-      "date": "2026-12-23T22:48:59Z",
-      "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
-      "description": "Reuters reported on December 23 in the US, with its story updated December 24, that South Korean memory-chip manufacturer SK Hynix plans to invest $10 billion during 2027 through a fund focused on AI and semiconductors. Its board approved the proposal on Wednesday. The company intends to contribute cash in quarterly payments and appoint an outside investment manager. The initiative follows strong profits supported by AI infrastructure demand. SK Hynix has not identified the fund's specific investments or geographical focus, and said its existing shareholder-return policy would stay in place.",
-      "meaning": "This is a capital allocation decision: management must decide how much cash to reinvest in its own business, distribute to shareholders, or invest elsewhere. An externally managed fund could give SK Hynix exposure to emerging AI businesses without directly building them itself. That creates potential new sources of return, but also introduces uncertainty because the eventual holdings, investment horizon and realized profits are not yet known.",
-      "finance": "An analyst should distinguish the investment fund from the chipmaker's ordinary manufacturing capital expenditures. Funding the investment uses cash, but the accounting and valuation treatment depends on the eventual structure and ownership rights. A sum-of-the-parts valuation could separate the operating semiconductor business from investment assets, avoiding double-counting. Assess whether prospective returns justify the opportunity cost of committing capital that could otherwise support factories or distributions.",
-      "watch": "Fund manager selection, quarterly cash commitments, disclosed holdings, semiconductor operating margins, existing manufacturing capex and shareholder distributions.",
-      "interview": "If a $10 billion commitment were funded in four equal installments, how much cash would be paid each quarter? Answer: $2.5 billion. Explain why cash committed to an investment fund is not automatically factory capex.",
+      "source": "Financial Times",
+      "title": "Amazon tests AI shopping partnerships while protecting its retail platform",
+      "date": "2026-12-25T11:00:08Z",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+      "description": "Amazon is experimenting with ways to let outside artificial intelligence assistants help shoppers discover products without surrendering control of the purchase. The Financial Times reported that Amazon announced a partnership with startup Instinct earlier in the week, allowing its assistant to recommend items from Amazon’s catalog while directing customers back to Amazon to complete checkout. The report also described discussions involving Meta and OpenAI, citing people familiar with the matter; those discussions are not confirmed partnerships. Amazon has its own AI shopping assistant, Alexa for Shopping, and faces questions about customer data, advertising and how third-party tools might be compensated.",
+      "meaning": "Imagine asking an AI assistant to find a laptop rather than typing searches into Amazon. If the assistant chooses the products, the starting point of online shopping changes. Amazon still wants to handle payment and fulfillment because those activities generate revenue and valuable customer information. The question is whether partnering with outside assistants will bring Amazon more shoppers or weaken its relationship with existing customers.",
+      "finance": "For valuation, analysts would examine whether AI referrals increase order volume and conversion rates enough to offset possible referral fees or weaker search-advertising revenue. Amazon could gain sales even if fewer shoppers start on its own website, but the economics depend on the terms of each partnership. These are possible effects, not established financial results. A forecast should separate retail margin, third-party seller fees and advertising revenue rather than assume every additional order has the same profitability.",
+      "watch": "Actual partnership announcements, checkout conversion, referral fees, advertising impressions, customer acquisition costs and Amazon's disclosures about shopping-assistant usage.",
+      "interview": "Suppose 100,000 AI referrals convert into purchases at 5%, with an average $80 order. Calculate orders and gross merchandise value: 5,000 orders and $400,000. Why is gross merchandise value not necessarily Amazon's reported revenue?",
       "summaryType": "editorial"
     },
     {
       "category": "Finance",
       "source": "Reuters",
-      "title": "Japan approves a record ¥151.7 trillion budget for fiscal 2027",
-      "date": "2026-12-25T00:19:47Z",
-      "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/",
-      "description": "Japan's cabinet approved its fiscal 2027 draft budget on December 25 local time. Planned spending totals ¥151.7 trillion, or roughly $937 billion, reflecting government investment, increased defence expenditure and temporary tax relief. The proposal envisages ¥39.5 trillion in fresh government bond issuance, supported by forecast tax receipts of ¥99.8 trillion compared with an estimated ¥94.1 trillion this fiscal year. Reuters reported that debt servicing is projected to rise from ¥31.3 trillion to ¥34.7 trillion. Strong nominal economic growth helps near-term revenues, but rising borrowing costs could erode that advantage over time.",
-      "meaning": "A government budget combines spending, tax revenue and financing. Inflation can raise tax collections because wages, prices and profits increase in nominal terms, but it may also raise future costs. Government debt with fixed interest rates does not instantly become more expensive when market yields rise. The higher cost emerges progressively as old bonds mature and replacement bonds are issued at prevailing rates.",
-      "finance": "For a bond investor, the central issue is whether future borrowing, inflation and interest rates change the yield demanded on Japanese government debt. A rise in market yields reduces the price of existing fixed-rate bonds, other things equal. Banks and businesses may also face changes in funding costs. An analyst should model alternative tax-revenue and interest-rate scenarios rather than assuming the budget's forecasts are certain outcomes.",
-      "watch": "Parliamentary budget approval, actual tax collections versus projections, Japanese government bond auction demand, yield-curve movements and Bank of Japan policy.",
-      "interview": "Projected debt servicing increases from ¥31.3 trillion to ¥34.7 trillion. Calculate the percentage increase: (34.7 − 31.3) ÷ 31.3 ≈ 10.9%. Why does refinancing risk emerge gradually?",
+      "title": "China signals higher public spending in 2027 to support economic activity",
+      "date": "2026-12-25T04:32:52Z",
+      "url": "https://www.reuters.com/markets/asia/china-plans-boost-spending-next-year-prop-up-economy-2026-12-25/",
+      "description": "China’s finance ministry indicated that it plans to increase fiscal spending next year after its annual finance conference, Reuters reported on December 25. Officials outlined measures intended to encourage household purchases and private-sector investment, alongside closer coordination between fiscal and monetary policies. The ministry also highlighted transfers to local governments and efforts to deal with undisclosed local government debt. Its priorities included social support in areas such as employment, childcare and pensions. The report did not establish a specific aggregate spending amount for 2027, so the eventual scale, allocation and implementation of the policy remain uncertain.",
+      "meaning": "Fiscal policy is the way a government uses spending, taxes and borrowing to influence economic conditions. When spending rises, companies may receive more orders and households may have more resources available to spend. But results depend on where the money goes, how rapidly projects proceed and whether households actually increase consumption. Support for heavily indebted local governments can also reduce financial strain without necessarily generating an immediate surge in growth.",
+      "finance": "A stronger demand outlook could improve revenue forecasts for consumer businesses, industrial suppliers and firms selling into China. Government borrowing and local debt restructuring could also influence bond yields, credit risk and bank balance sheets. These are scenarios, not guaranteed outcomes. In a valuation model, a sensible approach is to test different sales growth and margin assumptions while separately considering how a rise in borrowing costs would change the discount rate.",
+      "watch": "Formal 2027 budget figures, local government bond quotas, retail sales, private investment, approved projects, debt refinancing and monetary policy announcements.",
+      "interview": "A company forecasts $200 million of sales, then assumes fiscal support increases sales by 3%. What is the revised forecast? Answer: $206 million. What additional evidence would you need before making this assumption?",
       "summaryType": "editorial"
     },
     {
       "category": "Finance",
-      "source": "Ares Management / XPLR Infrastructure announcement",
-      "title": "Ares agrees to acquire XPLR Infrastructure's public units at a near-100% premium",
-      "date": "2026-12-24T12:30:00Z",
-      "url": "https://www.ir.ares.com/news/xplr-infrastructure-to-be-acquired-by-ares-for-dollar1100-per-common-unit-in-cash/3d4df72b-5f23-4c0e-a4c6-d20ab347356e",
-      "description": "On December 24, Ares and XPLR Infrastructure announced an agreement under which an Ares fund would buy XPLR's publicly traded partnership units for $11 each in cash, versus their December 23 close of $5.51. The restructuring includes plans for about $1.5 billion in additional sponsor equity and approximately $1.9 billion in new secured borrowing at the operating partnership. These funds, alongside anticipated asset-sale proceeds, would help retire existing convertible equity financing. Ares would own around 70% of the operating partnership and a NextEra Energy subsidiary would retain approximately 30%. Closing is anticipated in the second quarter of 2027, subject to approvals.",
-      "meaning": "A take-private acquisition removes a company's publicly traded ownership interests by purchasing them from investors. Here the transaction also restructures how the underlying renewable-power portfolio is funded. The price paid to existing public unitholders is distinct from the extra cash invested in the operating business. Replacing complex financing instruments with new equity and debt may simplify the capital structure, but it does not eliminate financing risk.",
-      "finance": "A banker would separate acquisition consideration from recapitalization sources and uses. The $11 offer is a unit price, not the entire enterprise value, which requires information about outstanding interests and net financing claims. Contracted cash flows can support debt capacity, but a lender must examine debt service, contract terms and counterparty creditworthiness. Sponsor returns would depend on operating performance, leverage, distributions and eventual exit value.",
-      "watch": "The 45-day go-shop process, unaffiliated unitholder approval, regulatory clearances, finalized term-loan terms, refinancing of convertible financing and the targeted Q2 2027 closing.",
-      "interview": "Calculate the offer premium over $5.51: ($11 ÷ $5.51) − 1 ≈ 99.6%. Why is the $1.9 billion new borrowing not the same as the acquisition's equity value?",
+      "source": "Reuters",
+      "title": "Woodside agrees to sell Browse LNG venture interest to XRG for up to $400 million",
+      "date": "2026-12-24T00:51:18Z",
+      "url": "https://www.reuters.com/business/energy/woodside-sell-stake-australias-browse-gas-project-abu-dhabis-xrg-2026-12-24/",
+      "description": "Australian energy producer Woodside has agreed to sell a 10.67% interest in the Browse joint venture to Abu Dhabi’s XRG for potential consideration of $400 million. The transaction combines $225 million of base consideration, payable in installments, and a further $175 million tied to the project producing its first liquefied natural gas if a final investment decision covering all three fields is made by June 30, 2032. Browse has not yet reached that investment decision, and the transaction remains subject to conditions. Woodside will retain an interest in the venture, while reducing its share of future project funding requirements.",
+      "meaning": "A joint venture lets several companies share the cost and risk of developing an asset that may take years to generate cash. Here, XRG is buying only part of the project, not the whole business. The agreement uses contingent consideration: part of the price becomes payable only if specified milestones happen. That helps a buyer avoid paying the entire maximum amount before the project's development risk is resolved.",
+      "finance": "The maximum headline consideration differs from the cash Woodside actually receives at closing or over time. An analyst would estimate the timing and likelihood of the contingent amount, discount those future receipts and compare the result with the value of the interest being sold and future financing obligations avoided. A project delay could reduce present value substantially. The actual financial outcome depends on approvals, development costs, commercial agreements and commodity prices.",
+      "watch": "Regulatory approvals, transaction completion, installment payments, capital expenditure estimates, investment decision deadline, first LNG milestone and future gas sales contracts.",
+      "interview": "What share of the $400 million maximum price is contingent? $175 million ÷ $400 million = 43.75%. Explain why a buyer's announced maximum consideration is not necessarily the deal's present value.",
       "summaryType": "editorial"
     },
     {
       "category": "Technology",
       "source": "Reuters",
-      "title": "Tokyo-area residents challenge a proposed GLP data-center development",
-      "date": "2026-12-25T09:58:00Z",
-      "url": "https://www.reuters.com/legal/government/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-2026-12-25/",
-      "description": "On December 25, Reuters reported that eight residents of Akishima, near Tokyo, filed a lawsuit seeking to stop construction of a GLP development comprising eight data centers and three logistics facilities. The residents raised concerns about noise, traffic, heat and safety. Their lawyers said construction of logistics buildings was underway, while building permission for the data-center portion had not been obtained. They also cited projections of substantial electricity consumption. GLP Japan, which is owned by Ares Management, declined to comment. The litigation follows unsuccessful local mediation and does not itself establish that construction will be prohibited.",
-      "meaning": "AI infrastructure involves more than chips and software. Data centers need land, power, grid connections, cooling systems and approval to build. Even if customer demand is strong, a proposed facility cannot generate operating revenue until it is built and commissioned. Local opposition and permitting uncertainties can therefore become real business constraints, potentially changing the expected timing and profitability of an investment.",
-      "finance": "A development model should forecast construction spending before operating income begins and explicitly consider delays. A later opening can defer rental revenue, increase funding costs and reduce the present value of cash flows. Model separate base, delayed-opening and cancellation cases instead of assuming an injunction will be granted. A project-finance analyst would also assess power procurement, construction contingencies, tenant commitments and the treatment of sunk development costs.",
-      "watch": "Court proceedings, permit decisions, revised development plans, power-supply arrangements, community engagement, capital commitments and any confirmed opening timetable.",
-      "interview": "A hypothetical project expects a $100 million payment at the end of year one. At a 10% discount rate, its present value is $90.91 million. If delayed until the end of year two, it is $82.64 million. What explains the $8.27 million difference?",
+      "title": "Japan outlines rare-earth extraction investment to diversify technology supply chains",
+      "date": "2026-12-25T00:30:09Z",
+      "url": "https://www.reuters.com/markets/commodities/japan-plans-23-billion-rare-earth-push-remote-pacific-island-2026-12-25/",
+      "description": "Japan is planning a roughly ¥370 billion investment program, equivalent to about $2.3 billion, over five years through March 2032 to advance rare-earth development near the remote Pacific island of Minamitori. Reuters reported that the fiscal 2027 allocation includes ¥20.52 billion. The initiative spans research, extraction technology, removal of water from recovered material and refining. It targets demonstration work in fiscal 2030 and commercial operations in fiscal 2031. The operator and refining locations have not been settled, and technical and economic hurdles remain. Japan hopes the initiative will reduce dependence on Chinese supplies of strategically important materials.",
+      "meaning": "Rare-earth elements are used in specialized magnets and other components needed for technologies such as electric motors and wind turbines. A country that depends heavily on one supplier can face price increases or shortages when trade is disrupted. Developing an alternative supply chain may improve resilience, but extracting materials from remote deep waters and processing them into useful products is technically demanding. Announced funding does not prove that production will be commercially competitive.",
+      "finance": "This is an example of a capital-intensive industrial project with significant execution uncertainty. Analysts might model large early investment outflows followed by potential future revenue or strategic supply benefits. Higher recovery rates, lower refining costs and predictable selling prices would improve project economics; delays or equipment problems would do the opposite. Public funding can lower private financing requirements, but its full economic benefit depends on a successful and commercially viable supply chain.",
+      "watch": "Extraction and refining trial results, awarded contracts, funding allocations, confirmed operators, recovery rates, unit production costs and commercial launch milestones.",
+      "interview": "If ¥20.52 billion is allocated out of a ¥370 billion planned program, what percentage is it? 20.52 ÷ 370 ≈ 5.5%. Why should you not assume the remainder is already paid or committed?",
       "summaryType": "editorial"
     }
   ],
   "marketPulse": {
-    "date": "2026-12-25",
-    "status": "US stock and bond markets closed for Christmas. Equity figures use Thursday's shortened session; other assets and economic data have their own dates.",
-    "headline": "Stocks ended the holiday-shortened week higher; trade optimism helped, while inflation and elevated Treasury yields remain an important risk.",
+    "date": "2026-12-26",
+    "status": "US stock and bond markets are closed for the Saturday weekend, following Friday's Christmas holiday. The most recent US equity session was Thursday, December 24 (shortened, 1 pm ET close); regular trading resumes Monday, December 28. Bitcoin trades continuously; other observations are individually dated.",
+    "headline": "US stocks finished the holiday-shortened week higher, but elevated inflation and borrowing costs remain important while Bitcoin has retreated from its Christmas high.",
     "drivers": [
-      "The six-month US-China tariff truce extension helped ease near-term trade concerns. Chip-export restrictions are a separate source of uncertainty.",
-      "The S&P 500 rose 1.8% for the week; the December inflation report and recent Fed hike keep financing costs in focus.",
-      "VIX fell from 15.68 to 14.82. Lower implied volatility suggests calmer near-term expectations, not an absence of risk."
+      "All four major US equity benchmarks advanced Thursday; the S&P 500 gained 1.8% over the week, amid quieter holiday trading (AP, Dec 24).",
+      "November core PCE inflation was 3.4% year over year, while Q3 real GDP grew at a 4.3% annualized pace; strong growth and persistent inflation matter for rate expectations (BEA, Dec 23).",
+      "Bitcoin traded at $48,900 early Saturday, 2% below Friday's UTC close; crypto continues trading even when US stocks are closed (FinanceFeeds, Dec 26)."
     ],
     "metrics": [
       {
@@ -69,7 +69,7 @@
         "name": "S&P 500",
         "value": "7,430.93",
         "change": "+0.7%",
-        "asOf": "Dec 24 close",
+        "asOf": "Dec 24, 2026 close",
         "meaning": "Broad benchmark for large US companies.",
         "source": "AP",
         "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
@@ -79,7 +79,7 @@
         "name": "Nasdaq Composite",
         "value": "25,187.15",
         "change": "+0.6%",
-        "asOf": "Dec 24 close",
+        "asOf": "Dec 24, 2026 close",
         "meaning": "Technology-heavy equity benchmark.",
         "source": "AP",
         "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
@@ -89,7 +89,7 @@
         "name": "Dow Jones",
         "value": "50,539.15",
         "change": "+0.9%",
-        "asOf": "Dec 24 close",
+        "asOf": "Dec 24, 2026 close",
         "meaning": "30 major US blue-chip companies; price weighted.",
         "source": "AP",
         "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
@@ -99,7 +99,7 @@
         "name": "Russell 2000",
         "value": "2,701.40",
         "change": "+0.5%",
-        "asOf": "Dec 24 close",
+        "asOf": "Dec 24, 2026 close",
         "meaning": "Smaller US companies; sensitive to funding costs and domestic growth.",
         "source": "AP",
         "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
@@ -109,7 +109,7 @@
         "name": "10-year Treasury",
         "value": "5.04%",
         "change": "",
-        "asOf": "Dec 24 Treasury daily rate",
+        "asOf": "Dec 24, 2026 Treasury daily rate",
         "meaning": "Long-term borrowing benchmark; relevant to DCF discount rates.",
         "source": "US Treasury",
         "url": "https://home.treasury.gov/"
@@ -119,7 +119,7 @@
         "name": "2-year Treasury",
         "value": "4.85%",
         "change": "",
-        "asOf": "Dec 24 Treasury daily rate",
+        "asOf": "Dec 24, 2026 Treasury daily rate",
         "meaning": "Sensitive to expected near-term central bank policy.",
         "source": "US Treasury",
         "url": "https://home.treasury.gov/"
@@ -129,7 +129,7 @@
         "name": "Fed funds target",
         "value": "4.00–4.25%",
         "change": "+25 bps at last meeting",
-        "asOf": "Dec 9 decision",
+        "asOf": "Dec 9, 2026 decision",
         "meaning": "The policy range influences short-term financing costs.",
         "source": "Federal Reserve",
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
@@ -139,17 +139,27 @@
         "name": "Core PCE inflation",
         "value": "3.4% YoY",
         "change": "+0.2% MoM",
-        "asOf": "November; released Dec 23",
+        "asOf": "November 2026; released Dec 23, 2026",
         "meaning": "Inflation excluding food and energy; one of the Fed's key signals.",
         "source": "BEA",
         "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      },
+      {
+        "group": "Rates & macro",
+        "name": "Real GDP growth",
+        "value": "4.3% annualized",
+        "change": "Unchanged vs second estimate; Q2 2.2%",
+        "asOf": "Q3 2026; third estimate released Dec 23, 2026",
+        "meaning": "Inflation-adjusted economic output growth, annualized from the prior quarter; not a daily market price.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
       },
       {
         "group": "Risk & FX",
         "name": "VIX",
         "value": "14.82",
         "change": "−5.48%",
-        "asOf": "Dec 24, 1:15 pm ET",
+        "asOf": "Dec 24, 2026, 1:15 pm ET",
         "meaning": "Option-implied expected volatility over about 30 days.",
         "source": "Cboe",
         "url": "https://www.cboe.com/data/quotes/vix/metrics/"
@@ -159,7 +169,7 @@
         "name": "US dollar index",
         "value": "106.07",
         "change": "−0.26%",
-        "asOf": "Dec 24 Reuters report",
+        "asOf": "Dec 24, 2026 Reuters report",
         "meaning": "Tracks the dollar against a basket of major currencies; FX affects global earnings.",
         "source": "Reuters",
         "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
@@ -169,7 +179,7 @@
         "name": "WTI crude",
         "value": "$80.93/bbl",
         "change": "−0.44%",
-        "asOf": "Dec 24 futures settlement",
+        "asOf": "Dec 24, 2026 futures settlement",
         "meaning": "US oil benchmark; affects energy producers and transport costs.",
         "source": "Reuters",
         "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
@@ -179,7 +189,7 @@
         "name": "Brent crude",
         "value": "$90.80/bbl",
         "change": "+0.17%",
-        "asOf": "Dec 24 futures settlement",
+        "asOf": "Dec 24, 2026 futures settlement",
         "meaning": "Global oil benchmark; a supply and inflation signal.",
         "source": "Reuters",
         "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
@@ -189,7 +199,7 @@
         "name": "Spot gold",
         "value": "$3,641.19/oz",
         "change": "+0.5%",
-        "asOf": "Dec 24, 13:17 UTC",
+        "asOf": "Dec 24, 2026, 13:17 UTC",
         "meaning": "Non-yielding safe-haven asset; also sensitive to real yields and the dollar.",
         "source": "Reuters via MarketScreener",
         "url": "https://www.marketscreener.com/news/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns-ce7959dbd881f721"
@@ -197,31 +207,31 @@
       {
         "group": "Commodities & crypto",
         "name": "Bitcoin",
-        "value": "Above $50,600",
-        "change": "Nearly +5% over 24h",
-        "asOf": "Dec 25 intraday high, reported 1:12 am ET",
+        "value": "$48,900",
+        "change": "−2.0% vs Friday UTC close",
+        "asOf": "Dec 26, 2026, 06:55 UTC (1:55 am ET); Coinbase spot",
         "meaning": "Trades continuously; unlike US equities, it does not close for Christmas.",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+        "source": "FinanceFeeds (Coinbase quote)",
+        "url": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"
       }
     ],
     "watch": [
       {
-        "date": "Dec 28",
-        "event": "US equity markets reopen; monitor market breadth and holiday liquidity.",
+        "date": "Dec 28, 2026",
+        "event": "US equities resume regular trading; compare breadth and liquidity with the holiday-shortened session.",
         "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
       },
       {
-        "date": "Dec 30",
-        "event": "FOMC minutes: look for differences over the pace of 2027 rate hikes.",
-        "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/"
+        "date": "Dec 30, 2026",
+        "event": "FOMC minutes at 2 pm ET; look for participants' reasoning about inflation and the policy path.",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
       },
       {
         "date": "Jan 28, 2027",
-        "event": "December PCE report: compare core inflation to the previous month and expectations.",
-        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        "event": "December personal income and outlays at 8:30 am ET; compare core PCE with the November reading.",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026/"
       }
     ],
-    "interview": "In 30 seconds: Stocks rose on reduced trade concerns, but the Fed remains focused on inflation. Explain why high Treasury yields could still pressure stock valuations. Then calculate the 10y–2y spread: 5.04% − 4.85% = 19 basis points."
+    "interview": "In 30 seconds, explain why a strong stock week and persistent inflation can coexist, and why high Treasury yields may still weigh on DCF valuations. Calculate the 10-year minus 2-year Treasury spread: 5.04% − 4.85% = 0.19 percentage point, or 19 basis points."
   }
 }
