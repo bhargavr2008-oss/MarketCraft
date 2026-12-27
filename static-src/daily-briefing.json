@@ -1,67 +1,67 @@
 {
-  "briefingDate": "2026-12-26",
+  "briefingDate": "2026-12-27",
   "items": [
     {
       "category": "Technology",
-      "source": "Financial Times",
-      "title": "Amazon tests AI shopping partnerships while protecting its retail platform",
-      "date": "2026-12-25T11:00:08Z",
-      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
-      "description": "Amazon is experimenting with ways to let outside artificial intelligence assistants help shoppers discover products without surrendering control of the purchase. The Financial Times reported that Amazon announced a partnership with startup Instinct earlier in the week, allowing its assistant to recommend items from Amazon’s catalog while directing customers back to Amazon to complete checkout. The report also described discussions involving Meta and OpenAI, citing people familiar with the matter; those discussions are not confirmed partnerships. Amazon has its own AI shopping assistant, Alexa for Shopping, and faces questions about customer data, advertising and how third-party tools might be compensated.",
-      "meaning": "Imagine asking an AI assistant to find a laptop rather than typing searches into Amazon. If the assistant chooses the products, the starting point of online shopping changes. Amazon still wants to handle payment and fulfillment because those activities generate revenue and valuable customer information. The question is whether partnering with outside assistants will bring Amazon more shoppers or weaken its relationship with existing customers.",
-      "finance": "For valuation, analysts would examine whether AI referrals increase order volume and conversion rates enough to offset possible referral fees or weaker search-advertising revenue. Amazon could gain sales even if fewer shoppers start on its own website, but the economics depend on the terms of each partnership. These are possible effects, not established financial results. A forecast should separate retail margin, third-party seller fees and advertising revenue rather than assume every additional order has the same profitability.",
-      "watch": "Actual partnership announcements, checkout conversion, referral fees, advertising impressions, customer acquisition costs and Amazon's disclosures about shopping-assistant usage.",
-      "interview": "Suppose 100,000 AI referrals convert into purchases at 5%, with an average $80 order. Calculate orders and gross merchandise value: 5,000 orders and $400,000. Why is gross merchandise value not necessarily Amazon's reported revenue?",
+      "source": "Reuters",
+      "title": "SK Hynix begins producing its next-generation HBM4E AI memory",
+      "date": "2026-12-27T00:12:25Z",
+      "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "description": "South Korean memory manufacturer SK Hynix announced on December 27 in Seoul that production had begun for its new eight-layer HBM4E memory. The chips are designed for demanding artificial intelligence computing tasks, where fast movement of data and lower power consumption are important. The company said starting production early would allow it to provide manufacturing-grade components for qualification by several customers. It did not identify a timetable for deliveries. Reuters reported that an industry analyst expected the initial output to serve primarily as customer samples rather than substantial shipments. Samsung’s increasing presence in high-bandwidth memory is also intensifying competition.",
+      "meaning": "AI accelerators need memory that can feed them information quickly enough to keep their processing units busy. High-bandwidth memory, or HBM, combines memory chips in vertical stacks to improve data transfer. A product announcement is an important technical milestone, but customers must test and approve the components before using them widely. This is why beginning production does not automatically mean that a company is receiving large commercial orders.",
+      "finance": "An analyst forecasting SK Hynix would separate the price earned per unit from the number of units shipped and the cost of making them. Better performance could support premium pricing if customers value it, while increasing competition could put pressure on selling prices. Manufacturing yields and the speed of customer approval may determine how quickly the investment contributes to earnings and cash flow. These are potential outcomes rather than reported HBM4E profit figures.",
+      "watch": "Customer qualification milestones, volume shipment schedules, average selling prices, manufacturing yields, Samsung's competitive products and capital expenditure guidance.",
+      "interview": "Suppose a manufacturer sells 100,000 memory units at $200 each and earns a 40% gross margin. Revenue is $20 million and gross profit is $8 million. Why might greater production volume improve gross margin?",
       "summaryType": "editorial"
     },
     {
       "category": "Finance",
       "source": "Reuters",
-      "title": "China signals higher public spending in 2027 to support economic activity",
-      "date": "2026-12-25T04:32:52Z",
-      "url": "https://www.reuters.com/markets/asia/china-plans-boost-spending-next-year-prop-up-economy-2026-12-25/",
-      "description": "China’s finance ministry indicated that it plans to increase fiscal spending next year after its annual finance conference, Reuters reported on December 25. Officials outlined measures intended to encourage household purchases and private-sector investment, alongside closer coordination between fiscal and monetary policies. The ministry also highlighted transfers to local governments and efforts to deal with undisclosed local government debt. Its priorities included social support in areas such as employment, childcare and pensions. The report did not establish a specific aggregate spending amount for 2027, so the eventual scale, allocation and implementation of the policy remain uncertain.",
-      "meaning": "Fiscal policy is the way a government uses spending, taxes and borrowing to influence economic conditions. When spending rises, companies may receive more orders and households may have more resources available to spend. But results depend on where the money goes, how rapidly projects proceed and whether households actually increase consumption. Support for heavily indebted local governments can also reduce financial strain without necessarily generating an immediate surge in growth.",
-      "finance": "A stronger demand outlook could improve revenue forecasts for consumer businesses, industrial suppliers and firms selling into China. Government borrowing and local debt restructuring could also influence bond yields, credit risk and bank balance sheets. These are scenarios, not guaranteed outcomes. In a valuation model, a sensible approach is to test different sales growth and margin assumptions while separately considering how a rise in borrowing costs would change the discount rate.",
-      "watch": "Formal 2027 budget figures, local government bond quotas, retail sales, private investment, approved projects, debt refinancing and monetary policy announcements.",
-      "interview": "A company forecasts $200 million of sales, then assumes fiscal support increases sales by 3%. What is the revised forecast? Answer: $206 million. What additional evidence would you need before making this assumption?",
+      "title": "China’s industrial profit growth slows despite a strong electronics sector",
+      "date": "2026-12-27T01:39:58Z",
+      "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/",
+      "description": "China's National Bureau of Statistics released new industrial profit figures on December 27 showing markedly slower growth in November. Profits increased 4.9% from the same month of 2025, compared with 20.1% annual growth in October. Across January through November, industrial profits reached 7.45 trillion yuan, 14.8% higher than the corresponding period of 2025. Electronics and communications equipment manufacturers recorded a 103.1% increase over those eleven months, whereas automobile manufacturers recorded a 28.5% fall. The figures cover industrial businesses whose annual revenue from core operations is at least 20 million yuan. The data highlight an uneven recovery rather than uniformly strong business conditions.",
+      "meaning": "An economy can have rapidly expanding businesses in one industry and struggling companies elsewhere. AI-related manufacturing has been a major source of strength in China, but the broader industrial profit report shows that momentum differs across sectors. Also, growing profits more slowly does not mean that profits have fallen. November's positive growth rate indicates higher profits than a year earlier, even though the increase was considerably smaller than in October.",
+      "finance": "For company analysis, the sector differences are a reminder that national growth figures alone cannot determine an individual firm's future earnings. An electronics supplier may have different pricing, demand and capital investment assumptions from an automobile manufacturer. Analysts could adjust revenue forecasts and operating margins to reflect these differences, then test whether the resulting cash flows justify the valuation. Strong historical profit growth does not establish that the same growth rate is sustainable.",
+      "watch": "December industrial profits, separate industry margins and revenue, domestic retail demand, export orders, semiconductor trade rules and the implementation of 2027 fiscal measures.",
+      "interview": "Industrial profit growth slowed from 20.1% to 4.9%. Calculate the difference: 15.2 percentage points. Why does that not mean profits fell by 15.2%?",
+      "summaryType": "editorial"
+    },
+    {
+      "category": "Finance",
+      "source": "Imperial Brands (company announcement)",
+      "title": "Imperial Brands board signals provisional support for £30.2 billion takeover proposal",
+      "date": "2026-12-24",
+      "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1",
+      "description": "In a December 24 statement, Imperial Brands said its board had received a revised acquisition proposal from Altria and Japan Tobacco the previous day. The proposed terms include £40 in cash for each Imperial share, valuing the entire share capital at approximately £30.2 billion, alongside certain permitted dividends. The board indicated that it was inclined to recommend the proposal if the bidders make a formal offer on those terms. The deadline for declaring a firm intention was extended to January 15. The proposal remains conditional and non-binding, meaning the announcement does not establish that the takeover will occur.",
+      "meaning": "The board of a target company evaluates whether an acquiring company's offer is fair to its shareholders. A board's provisional support can be an important step toward an agreement, but it is not a completed sale. Here the proposed cash payment and permitted dividends are separate components of shareholder value. The next stage is a formal offer, which may involve additional conditions, legal approvals and a defined timetable.",
+      "finance": "The announced £30.2 billion relates to equity value, not necessarily enterprise value. To estimate enterprise value, an analyst would normally add relevant debt and subtract available cash, alongside any other required adjustments. An acquirer would also model financing costs, transaction expenses and potential synergies. The offer may still fail or change, so the market price can differ from the proposed payment. This is a transaction-analysis example, not a recommendation concerning any of the companies.",
+      "watch": "January 15 firm-offer deadline, definitive transaction documents, financing arrangements, shareholder conditions, competition review and confirmation of permitted dividends.",
+      "interview": "Suppose a hypothetical deal has £30.2 billion equity value, £9 billion debt and £2 billion cash. Enterprise value is £37.2 billion. The debt and cash here are illustrative, not Imperial's actual balances.",
       "summaryType": "editorial"
     },
     {
       "category": "Finance",
       "source": "Reuters",
-      "title": "Woodside agrees to sell Browse LNG venture interest to XRG for up to $400 million",
-      "date": "2026-12-24T00:51:18Z",
-      "url": "https://www.reuters.com/business/energy/woodside-sell-stake-australias-browse-gas-project-abu-dhabis-xrg-2026-12-24/",
-      "description": "Australian energy producer Woodside has agreed to sell a 10.67% interest in the Browse joint venture to Abu Dhabi’s XRG for potential consideration of $400 million. The transaction combines $225 million of base consideration, payable in installments, and a further $175 million tied to the project producing its first liquefied natural gas if a final investment decision covering all three fields is made by June 30, 2032. Browse has not yet reached that investment decision, and the transaction remains subject to conditions. Woodside will retain an interest in the venture, while reducing its share of future project funding requirements.",
-      "meaning": "A joint venture lets several companies share the cost and risk of developing an asset that may take years to generate cash. Here, XRG is buying only part of the project, not the whole business. The agreement uses contingent consideration: part of the price becomes payable only if specified milestones happen. That helps a buyer avoid paying the entire maximum amount before the project's development risk is resolved.",
-      "finance": "The maximum headline consideration differs from the cash Woodside actually receives at closing or over time. An analyst would estimate the timing and likelihood of the contingent amount, discount those future receipts and compare the result with the value of the interest being sold and future financing obligations avoided. A project delay could reduce present value substantially. The actual financial outcome depends on approvals, development costs, commercial agreements and commodity prices.",
-      "watch": "Regulatory approvals, transaction completion, installment payments, capital expenditure estimates, investment decision deadline, first LNG milestone and future gas sales contracts.",
-      "interview": "What share of the $400 million maximum price is contingent? $175 million ÷ $400 million = 43.75%. Explain why a buyer's announced maximum consideration is not necessarily the deal's present value.",
-      "summaryType": "editorial"
-    },
-    {
-      "category": "Technology",
-      "source": "Reuters",
-      "title": "Japan outlines rare-earth extraction investment to diversify technology supply chains",
-      "date": "2026-12-25T00:30:09Z",
-      "url": "https://www.reuters.com/markets/commodities/japan-plans-23-billion-rare-earth-push-remote-pacific-island-2026-12-25/",
-      "description": "Japan is planning a roughly ¥370 billion investment program, equivalent to about $2.3 billion, over five years through March 2032 to advance rare-earth development near the remote Pacific island of Minamitori. Reuters reported that the fiscal 2027 allocation includes ¥20.52 billion. The initiative spans research, extraction technology, removal of water from recovered material and refining. It targets demonstration work in fiscal 2030 and commercial operations in fiscal 2031. The operator and refining locations have not been settled, and technical and economic hurdles remain. Japan hopes the initiative will reduce dependence on Chinese supplies of strategically important materials.",
-      "meaning": "Rare-earth elements are used in specialized magnets and other components needed for technologies such as electric motors and wind turbines. A country that depends heavily on one supplier can face price increases or shortages when trade is disrupted. Developing an alternative supply chain may improve resilience, but extracting materials from remote deep waters and processing them into useful products is technically demanding. Announced funding does not prove that production will be commercially competitive.",
-      "finance": "This is an example of a capital-intensive industrial project with significant execution uncertainty. Analysts might model large early investment outflows followed by potential future revenue or strategic supply benefits. Higher recovery rates, lower refining costs and predictable selling prices would improve project economics; delays or equipment problems would do the opposite. Public funding can lower private financing requirements, but its full economic benefit depends on a successful and commercially viable supply chain.",
-      "watch": "Extraction and refining trial results, awarded contracts, funding allocations, confirmed operators, recovery rates, unit production costs and commercial launch milestones.",
-      "interview": "If ¥20.52 billion is allocated out of a ¥370 billion planned program, what percentage is it? 20.52 ÷ 370 ≈ 5.5%. Why should you not assume the remainder is already paid or committed?",
+      "title": "ECB policymaker says a pause in rate hikes is likely, not guaranteed",
+      "date": "2026-12-24T09:16:44Z",
+      "url": "https://www.reuters.com/business/finance/ecb-likely-pause-rate-hikes-next-meeting-stournaras-says-2026-12-24/",
+      "description": "In an interview published December 24, Greek central bank governor and European Central Bank policymaker Yannis Stournaras said the ECB was likely to stop increasing rates temporarily at its next meeting. He noted that the institution had already delivered three increases totaling 75 basis points and emphasized that future decisions would depend on incoming information. Reuters reported that the ECB expected inflation to remain above its 2% objective until 2028. Stournaras favored bringing inflation down without unnecessary damage to businesses or the banking system. His remarks describe one policymaker's outlook and do not constitute an official decision on the next interest rate.",
+      "meaning": "A central bank increases interest rates to make borrowing more expensive, which can cool demand and help slow price increases. Pausing means leaving the policy rate where it is while evaluating how previous decisions affect the economy. It does not mean that rates have fallen or that new cuts are imminent. Central banks face a balancing act because the effects of interest rate changes can take time to reach households and companies.",
+      "finance": "A potential pause matters to bond traders because a change in expected future policy can move yields even when the current rate is unchanged. Companies refinancing debt may still face expensive borrowing, and higher discount rates can reduce the present value of projected cash flows. Banks may see changes in net interest margins or credit losses. The direction and magnitude of these effects depend on market expectations, the yield curve and the subsequent data.",
+      "watch": "Euro area inflation, ECB meeting statements, wage growth, lending activity, bond yields and any changes to official economic projections.",
+      "interview": "A floating-rate €10 million loan becomes 75 basis points more expensive over a year. Assuming the full increase passes through, annual interest rises by €75,000. Explain why a pause does not reverse this cost.",
       "summaryType": "editorial"
     }
   ],
   "marketPulse": {
-    "date": "2026-12-26",
-    "status": "US stock and bond markets are closed for the Saturday weekend, following Friday's Christmas holiday. The most recent US equity session was Thursday, December 24 (shortened, 1 pm ET close); regular trading resumes Monday, December 28. Bitcoin trades continuously; other observations are individually dated.",
-    "headline": "US stocks finished the holiday-shortened week higher, but elevated inflation and borrowing costs remain important while Bitcoin has retreated from its Christmas high.",
+    "date": "2026-12-27",
+    "status": "US stock and bond markets are closed Sunday, December 27. Friday was the Christmas holiday; the latest completed US equity session was Thursday, December 24, ending at 1 pm ET. Regular equity trading is scheduled to resume Monday, December 28, at 9:30 am ET. Crypto trades continuously; all figures below are dated observations.",
+    "headline": "The last US session ended with broad equity gains, while persistent inflation, softer payroll data and the upcoming Fed minutes provide context for Monday's reopening.",
     "drivers": [
-      "All four major US equity benchmarks advanced Thursday; the S&P 500 gained 1.8% over the week, amid quieter holiday trading (AP, Dec 24).",
-      "November core PCE inflation was 3.4% year over year, while Q3 real GDP grew at a 4.3% annualized pace; strong growth and persistent inflation matter for rate expectations (BEA, Dec 23).",
-      "Bitcoin traded at $48,900 early Saturday, 2% below Friday's UTC close; crypto continues trading even when US stocks are closed (FinanceFeeds, Dec 26)."
+      "Trade optimism and large-cap stocks helped the S&P 500 finish the shortened week 1.8% higher; communication services rose 1.2% in the December 24 session (AP and Reuters).",
+      "November core PCE inflation was 3.4% year over year, but November nonfarm payrolls decreased by 6,000; the Fed faces competing inflation and employment signals (BEA and BLS).",
+      "Bitcoin rebounded to $49,790.90 by 6 am ET Sunday, about 0.9% above the December 26, 7 pm ET reference opening price (StatMuse)."
     ],
     "metrics": [
       {
@@ -155,11 +155,31 @@
         "url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
       },
       {
+        "group": "Rates & macro",
+        "name": "Nonfarm payrolls",
+        "value": "−6,000 jobs",
+        "change": "Monthly change, not a percentage",
+        "asOf": "November 2026; initial release Dec 4, 2026",
+        "meaning": "Measures the change in payroll jobs outside agriculture; relevant to consumer demand and Fed policy.",
+        "source": "Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf"
+      },
+      {
+        "group": "Rates & macro",
+        "name": "Unemployment rate",
+        "value": "4.0%",
+        "change": "Little changed from prior month (BLS)",
+        "asOf": "November 2026; released Dec 4, 2026",
+        "meaning": "Percentage of the labor force without a job but actively seeking work.",
+        "source": "Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf"
+      },
+      {
         "group": "Risk & FX",
         "name": "VIX",
         "value": "14.82",
-        "change": "−5.48%",
-        "asOf": "Dec 24, 2026, 1:15 pm ET",
+        "change": "−0.86 index points (Cboe reported net change)",
+        "asOf": "Dec 24, 2026, 1:15 pm ET (delayed quote)",
         "meaning": "Option-implied expected volatility over about 30 days.",
         "source": "Cboe",
         "url": "https://www.cboe.com/data/quotes/vix/metrics/"
@@ -207,31 +227,36 @@
       {
         "group": "Commodities & crypto",
         "name": "Bitcoin",
-        "value": "$48,900",
-        "change": "−2.0% vs Friday UTC close",
-        "asOf": "Dec 26, 2026, 06:55 UTC (1:55 am ET); Coinbase spot",
+        "value": "$49,790.90",
+        "change": "+0.9% vs Dec 26, 7 pm ET open",
+        "asOf": "Dec 27, 2026, 6 am ET (5–6 am hourly close)",
         "meaning": "Trades continuously; unlike US equities, it does not close for Christmas.",
-        "source": "FinanceFeeds (Coinbase quote)",
-        "url": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"
+        "source": "StatMuse Money",
+        "url": "https://www.statmuse.com/money/ask/chart-bitcoin"
       }
     ],
     "watch": [
       {
         "date": "Dec 28, 2026",
-        "event": "US equities resume regular trading; compare breadth and liquidity with the holiday-shortened session.",
-        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+        "event": "US equities reopen at 9:30 am ET; observe market breadth, liquidity and technology sentiment.",
+        "url": "https://www.nyse.com/trade/hours-calendars?os=os%2F"
       },
       {
         "date": "Dec 30, 2026",
-        "event": "FOMC minutes at 2 pm ET; look for participants' reasoning about inflation and the policy path.",
+        "event": "FOMC minutes at 2 pm ET; look for how policymakers weighed inflation and employment.",
         "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
       },
       {
-        "date": "Jan 28, 2027",
-        "event": "December personal income and outlays at 8:30 am ET; compare core PCE with the November reading.",
-        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026/"
+        "date": "Jan 5, 2027",
+        "event": "November JOLTS job openings at 10 am ET; watch labor demand.",
+        "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+      },
+      {
+        "date": "Jan 8, 2027",
+        "event": "December employment report at 8:30 am ET; compare payroll growth and unemployment to November.",
+        "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
       }
     ],
-    "interview": "In 30 seconds, explain why a strong stock week and persistent inflation can coexist, and why high Treasury yields may still weigh on DCF valuations. Calculate the 10-year minus 2-year Treasury spread: 5.04% − 4.85% = 0.19 percentage point, or 19 basis points."
+    "interview": "In 30 seconds, explain why stocks can rise while inflation remains elevated and employment softens. If a floating-rate borrower has $2 million of debt, a 25-basis-point rate increase adds $5,000 of annual interest, assuming the full increase passes through."
   }
 }
