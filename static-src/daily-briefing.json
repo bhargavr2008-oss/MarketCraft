@@ -1,67 +1,67 @@
 {
-  "briefingDate": "2026-12-27",
+  "briefingDate": "2026-12-28",
   "items": [
     {
       "category": "Technology",
       "source": "Reuters",
-      "title": "SK Hynix begins producing its next-generation HBM4E AI memory",
-      "date": "2026-12-27T00:12:25Z",
-      "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
-      "description": "South Korean memory manufacturer SK Hynix announced on December 27 in Seoul that production had begun for its new eight-layer HBM4E memory. The chips are designed for demanding artificial intelligence computing tasks, where fast movement of data and lower power consumption are important. The company said starting production early would allow it to provide manufacturing-grade components for qualification by several customers. It did not identify a timetable for deliveries. Reuters reported that an industry analyst expected the initial output to serve primarily as customer samples rather than substantial shipments. Samsung’s increasing presence in high-bandwidth memory is also intensifying competition.",
-      "meaning": "AI accelerators need memory that can feed them information quickly enough to keep their processing units busy. High-bandwidth memory, or HBM, combines memory chips in vertical stacks to improve data transfer. A product announcement is an important technical milestone, but customers must test and approve the components before using them widely. This is why beginning production does not automatically mean that a company is receiving large commercial orders.",
-      "finance": "An analyst forecasting SK Hynix would separate the price earned per unit from the number of units shipped and the cost of making them. Better performance could support premium pricing if customers value it, while increasing competition could put pressure on selling prices. Manufacturing yields and the speed of customer approval may determine how quickly the investment contributes to earnings and cash flow. These are potential outcomes rather than reported HBM4E profit figures.",
-      "watch": "Customer qualification milestones, volume shipment schedules, average selling prices, manufacturing yields, Samsung's competitive products and capital expenditure guidance.",
-      "interview": "Suppose a manufacturer sells 100,000 memory units at $200 each and earns a 40% gross margin. Revenue is $20 million and gross profit is $8 million. Why might greater production volume improve gross margin?",
+      "title": "Trump says he will allow advanced AI chip export bill to become law without signing it",
+      "date": "2026-12-27T21:39:55Z",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "description": "On Sunday, US President Donald Trump said he would permit legislation restricting Chinese access to advanced AI semiconductors to take effect without his signature, changing his position from Thursday when he said he would sign it. Congress had passed the legislation without opposition. The measure would strengthen oversight of advanced semiconductor exports, introduce chip tracking requirements and tighten rules involving equipment supplied by US allies. China reiterated its warning of possible countermeasures on Monday. The president's statement indicates his intended response, but the timing of enactment and the rules that companies would need to follow remain important subsequent developments.",
+      "meaning": "Semiconductor manufacturers sell into many countries, and their access to those customers can depend on government permissions. An export restriction can reduce the markets a chip company can serve even when demand for its products is strong. A trading relationship can also have separate rules for tariffs and technology exports, so progress in one area does not eliminate all risks in the other.",
+      "finance": "For a chipmaker, analysts might estimate the part of revenue exposed to the affected products and regions, then test scenarios for lost sales, alternative demand and compliance costs. The effects on operating profit could be larger or smaller than the revenue effect depending on the margins of restricted products and the ability to redirect capacity. These are possible financial consequences, rather than quantified losses announced by the affected companies.",
+      "watch": "Formal enactment, Commerce Department guidance, effective dates and licensing rules, company revenue guidance, customer orders and any confirmed Chinese trade response.",
+      "interview": "A hypothetical chipmaker earns $10 billion in revenue, of which $2 billion comes from affected products. If half that exposed revenue is lost and none replaced, total revenue would decline by $1 billion, or 10%. What cost information would you need to estimate the profit impact?",
       "summaryType": "editorial"
     },
     {
       "category": "Finance",
       "source": "Reuters",
-      "title": "China’s industrial profit growth slows despite a strong electronics sector",
-      "date": "2026-12-27T01:39:58Z",
-      "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/",
-      "description": "China's National Bureau of Statistics released new industrial profit figures on December 27 showing markedly slower growth in November. Profits increased 4.9% from the same month of 2025, compared with 20.1% annual growth in October. Across January through November, industrial profits reached 7.45 trillion yuan, 14.8% higher than the corresponding period of 2025. Electronics and communications equipment manufacturers recorded a 103.1% increase over those eleven months, whereas automobile manufacturers recorded a 28.5% fall. The figures cover industrial businesses whose annual revenue from core operations is at least 20 million yuan. The data highlight an uneven recovery rather than uniformly strong business conditions.",
-      "meaning": "An economy can have rapidly expanding businesses in one industry and struggling companies elsewhere. AI-related manufacturing has been a major source of strength in China, but the broader industrial profit report shows that momentum differs across sectors. Also, growing profits more slowly does not mean that profits have fallen. November's positive growth rate indicates higher profits than a year earlier, even though the increase was considerably smaller than in October.",
-      "finance": "For company analysis, the sector differences are a reminder that national growth figures alone cannot determine an individual firm's future earnings. An electronics supplier may have different pricing, demand and capital investment assumptions from an automobile manufacturer. Analysts could adjust revenue forecasts and operating margins to reflect these differences, then test whether the resulting cash flows justify the valuation. Strong historical profit growth does not establish that the same growth rate is sustainable.",
-      "watch": "December industrial profits, separate industry margins and revenue, domestic retail demand, export orders, semiconductor trade rules and the implementation of 2027 fiscal measures.",
-      "interview": "Industrial profit growth slowed from 20.1% to 4.9%. Calculate the difference: 15.2 percentage points. Why does that not mean profits fell by 15.2%?",
-      "summaryType": "editorial"
-    },
-    {
-      "category": "Finance",
-      "source": "Imperial Brands (company announcement)",
-      "title": "Imperial Brands board signals provisional support for £30.2 billion takeover proposal",
-      "date": "2026-12-24",
-      "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1",
-      "description": "In a December 24 statement, Imperial Brands said its board had received a revised acquisition proposal from Altria and Japan Tobacco the previous day. The proposed terms include £40 in cash for each Imperial share, valuing the entire share capital at approximately £30.2 billion, alongside certain permitted dividends. The board indicated that it was inclined to recommend the proposal if the bidders make a formal offer on those terms. The deadline for declaring a firm intention was extended to January 15. The proposal remains conditional and non-binding, meaning the announcement does not establish that the takeover will occur.",
-      "meaning": "The board of a target company evaluates whether an acquiring company's offer is fair to its shareholders. A board's provisional support can be an important step toward an agreement, but it is not a completed sale. Here the proposed cash payment and permitted dividends are separate components of shareholder value. The next stage is a formal offer, which may involve additional conditions, legal approvals and a defined timetable.",
-      "finance": "The announced £30.2 billion relates to equity value, not necessarily enterprise value. To estimate enterprise value, an analyst would normally add relevant debt and subtract available cash, alongside any other required adjustments. An acquirer would also model financing costs, transaction expenses and potential synergies. The offer may still fail or change, so the market price can differ from the proposed payment. This is a transaction-analysis example, not a recommendation concerning any of the companies.",
-      "watch": "January 15 firm-offer deadline, definitive transaction documents, financing arrangements, shareholder conditions, competition review and confirmation of permitted dividends.",
-      "interview": "Suppose a hypothetical deal has £30.2 billion equity value, £9 billion debt and £2 billion cash. Enterprise value is £37.2 billion. The debt and cash here are illustrative, not Imperial's actual balances.",
+      "title": "Prysmian agrees to purchase TKH Group’s optical fiber business at €225 million enterprise value",
+      "date": "2026-12-28T08:30:55Z",
+      "url": "https://www.reuters.com/technology/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-2026-12-28/",
+      "description": "Italian cable manufacturer Prysmian announced on Monday an agreement to acquire the optical fiber activities of Dutch company TKH Group and associated assets. Prysmian's announcement gives the transaction an enterprise value of €225 million, with the final payment subject to closing adjustments for cash, debt and normalized working capital. The operations are expected to generate €126 million in revenue and €33 million in EBITDA in 2026. Prysmian said the transaction would add capacity for serving large data center customers. The company expects to complete the acquisition during the first half of 2027, subject to regulatory and other closing conditions.",
+      "meaning": "Large data centers rely on fiber-optic connections to transfer information. Rather than building every additional manufacturing facility itself, a company can acquire an existing business with production assets and experience. In this transaction the €225 million figure values the operating business as an enterprise. The final amount paid to the seller can differ from enterprise value if closing cash, debt or working capital adjustments are required.",
+      "finance": "Using the stated 2026 EBITDA estimate, the headline enterprise value implies a valuation of roughly 6.8 times EBITDA. That ratio can help compare acquisitions, but it does not alone show whether the price is attractive. An analyst would also consider the consistency of EBITDA definitions, customer contracts, capital expenditure, expected demand, integration costs and potential cost savings. The announced revenue and EBITDA are estimates, not audited full-year results.",
+      "watch": "Actual 2026 financial results, approval and closing announcements, working capital adjustments, data center customer contracts, integration costs and manufacturing capacity utilization.",
+      "interview": "Calculate the transaction EV/EBITDA multiple: €225m ÷ €33m ≈ 6.8x. Calculate expected EBITDA margin: €33m ÷ €126m ≈ 26.2%. Explain why EBITDA is different from free cash flow.",
       "summaryType": "editorial"
     },
     {
       "category": "Finance",
       "source": "Reuters",
-      "title": "ECB policymaker says a pause in rate hikes is likely, not guaranteed",
-      "date": "2026-12-24T09:16:44Z",
-      "url": "https://www.reuters.com/business/finance/ecb-likely-pause-rate-hikes-next-meeting-stournaras-says-2026-12-24/",
-      "description": "In an interview published December 24, Greek central bank governor and European Central Bank policymaker Yannis Stournaras said the ECB was likely to stop increasing rates temporarily at its next meeting. He noted that the institution had already delivered three increases totaling 75 basis points and emphasized that future decisions would depend on incoming information. Reuters reported that the ECB expected inflation to remain above its 2% objective until 2028. Stournaras favored bringing inflation down without unnecessary damage to businesses or the banking system. His remarks describe one policymaker's outlook and do not constitute an official decision on the next interest rate.",
-      "meaning": "A central bank increases interest rates to make borrowing more expensive, which can cool demand and help slow price increases. Pausing means leaving the policy rate where it is while evaluating how previous decisions affect the economy. It does not mean that rates have fallen or that new cuts are imminent. Central banks face a balancing act because the effects of interest rate changes can take time to reach households and companies.",
-      "finance": "A potential pause matters to bond traders because a change in expected future policy can move yields even when the current rate is unchanged. Companies refinancing debt may still face expensive borrowing, and higher discount rates can reduce the present value of projected cash flows. Banks may see changes in net interest margins or credit losses. The direction and magnitude of these effects depend on market expectations, the yield curve and the subsequent data.",
-      "watch": "Euro area inflation, ECB meeting statements, wage growth, lending activity, bond yields and any changes to official economic projections.",
-      "interview": "A floating-rate €10 million loan becomes 75 basis points more expensive over a year. Assuming the full increase passes through, annual interest rises by €75,000. Explain why a pause does not reverse this cost.",
+      "title": "Major Chinese banks reportedly plan larger 2027 cybersecurity budgets",
+      "date": "2026-12-28T08:50:14Z",
+      "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/",
+      "description": "Reuters reported on Monday that three of China's largest state-owned banks, Industrial and Commercial Bank of China, Agricultural Bank of China and China Construction Bank, plan to raise security spending by approximately 10% to 15% in 2027, according to people familiar with their plans. The spending would cover system improvements, stronger controls and trials of encryption designed to resist future quantum computing threats. Reuters also identified procurement notices from several other Chinese banks seeking related products or services. The three major lenders had not immediately commented, and the reported budget plans should not be treated as officially confirmed amounts.",
+      "meaning": "Banks depend on secure computer systems to process payments, store customer information and maintain public confidence. New technologies can make existing defenses less effective, prompting banks to spend on prevention instead of waiting until a problem occurs. Quantum-resistant encryption is intended to help protect information against future advances in computing. Such investments may be necessary even if they do not directly create new revenue.",
+      "finance": "Higher security spending could reduce banks' near-term profitability when expenses rise faster than revenue. Some purchases may qualify as capital investment rather than immediate expenses, depending on accounting rules and the assets involved. Stronger defenses may also reduce future losses from disruptions, fraud or remedial work. For cybersecurity vendors, higher customer budgets could mean additional orders, but contracts must actually be awarded before anticipated demand becomes recognized revenue.",
+      "watch": "Bank annual reports and 2027 budget guidance, procurement awards, technology spending disclosures, recognized operating expenses, capitalized software and verified security incident costs.",
+      "interview": "If a bank's annual cybersecurity budget is ¥200 million and rises by 15%, the new budget is ¥230 million, an increase of ¥30 million. If all of that increase were expensed, what would happen to pretax profit, all else equal? It would fall by ¥30 million.",
+      "summaryType": "editorial"
+    },
+    {
+      "category": "Finance",
+      "source": "Reuters",
+      "title": "Bank of Japan’s December meeting summary reveals debate over yen weakness and inflation",
+      "date": "2026-12-28T00:15:31Z",
+      "url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/",
+      "description": "A summary published Monday of the Bank of Japan's December 17–18 policy meeting showed concern about the effect of a weaker yen on domestic inflation. Some participants emphasized the risk that currency depreciation and higher import costs could increase prices further, while others warned about fragile consumption and the effect of financial market volatility. The bank raised its policy rate to 1.5% in December, according to Reuters, but the discussion showed differing views about the timing of further increases. The next policy meeting is scheduled for January 21–22. The summary describes views from an earlier meeting rather than a new rate decision.",
+      "meaning": "When the yen weakens against the dollar, Japanese businesses importing goods priced in dollars may need more yen to buy the same quantity. This can increase production costs and consumer prices. Japanese exporters earning dollars may benefit when converting overseas sales into yen. A central bank considers these effects alongside domestic wages, spending and economic growth when deciding whether borrowing costs should rise.",
+      "finance": "Currency changes can affect a multinational company's translated revenue and actual operating costs in different ways. A Japanese importer without hedges could suffer lower margins if it cannot pass higher import prices to customers. A stronger rate outlook may also change bond prices and the cost of financing. An analyst should examine the company's net currency exposure, hedging arrangements and pricing power rather than assume all Japanese businesses benefit from a weaker yen.",
+      "watch": "January 21–22 policy meeting, Japanese CPI and wages, yen-dollar exchange rate, government bond yields, household consumption and central bank communications.",
+      "interview": "A Japanese company buys $1 million of imported components. If the exchange rate moves from ¥150 to ¥160 per dollar, the yen cost rises from ¥150 million to ¥160 million, or about 6.7%. How could currency hedging reduce that uncertainty?",
       "summaryType": "editorial"
     }
   ],
   "marketPulse": {
-    "date": "2026-12-27",
-    "status": "US stock and bond markets are closed Sunday, December 27. Friday was the Christmas holiday; the latest completed US equity session was Thursday, December 24, ending at 1 pm ET. Regular equity trading is scheduled to resume Monday, December 28, at 9:30 am ET. Crypto trades continuously; all figures below are dated observations.",
-    "headline": "The last US session ended with broad equity gains, while persistent inflation, softer payroll data and the upcoming Fed minutes provide context for Monday's reopening.",
+    "date": "2026-12-28",
+    "status": "Monday, December 28: US regular cash equity markets have not opened yet; the scheduled session runs 9:30 am–4 pm ET. The latest completed cash-equity session was Thursday, December 24 (1 pm ET early close), followed by the Christmas holiday and weekend. Today's commodity, currency and crypto quotes are separate dated intraday observations, not settlement prices.",
+    "headline": "US equities head into the reopening with softer index futures and a stronger dollar as investors reassess chip export restrictions and await Wednesday's Fed minutes.",
     "drivers": [
-      "Trade optimism and large-cap stocks helped the S&P 500 finish the shortened week 1.8% higher; communication services rose 1.2% in the December 24 session (AP and Reuters).",
-      "November core PCE inflation was 3.4% year over year, but November nonfarm payrolls decreased by 6,000; the Fed faces competing inflation and employment signals (BEA and BLS).",
-      "Bitcoin rebounded to $49,790.90 by 6 am ET Sunday, about 0.9% above the December 26, 7 pm ET reference opening price (StatMuse)."
+      "Reuters reported S&P 500 futures down 0.5% and Nasdaq-100 futures down 1% Monday morning amid renewed concerns about advanced AI chip export rules; these are futures, not cash index returns.",
+      "The dollar strengthened as investors sought safety and considered the prospect of further Fed tightening; spot gold was down 1.2% at 11:56 UTC (Reuters).",
+      "Oil futures were mixed at 11:09 UTC as traders evaluated geopolitical uncertainty and possible diplomatic talks; Brent was down 0.19% and WTI up 0.05% (Reuters)."
     ],
     "metrics": [
       {
@@ -187,52 +187,52 @@
       {
         "group": "Risk & FX",
         "name": "US dollar index",
-        "value": "106.07",
-        "change": "−0.26%",
-        "asOf": "Dec 24, 2026 Reuters report",
+        "value": "106.37",
+        "change": "+0.2%",
+        "asOf": "Dec 28, 2026; Reuters Monday premarket report",
         "meaning": "Tracks the dollar against a basket of major currencies; FX affects global earnings.",
         "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
       },
       {
         "group": "Commodities & crypto",
         "name": "WTI crude",
-        "value": "$80.93/bbl",
-        "change": "−0.44%",
-        "asOf": "Dec 24, 2026 futures settlement",
+        "value": "$80.97/bbl",
+        "change": "+0.05%",
+        "asOf": "Dec 28, 2026, 11:09 UTC; futures intraday",
         "meaning": "US oil benchmark; affects energy producers and transport costs.",
         "source": "Reuters",
-        "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+        "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
       },
       {
         "group": "Commodities & crypto",
         "name": "Brent crude",
-        "value": "$90.80/bbl",
-        "change": "+0.17%",
-        "asOf": "Dec 24, 2026 futures settlement",
+        "value": "$90.63/bbl",
+        "change": "−0.19%",
+        "asOf": "Dec 28, 2026, 11:09 UTC; futures intraday",
         "meaning": "Global oil benchmark; a supply and inflation signal.",
         "source": "Reuters",
-        "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+        "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
       },
       {
         "group": "Commodities & crypto",
         "name": "Spot gold",
-        "value": "$3,641.19/oz",
-        "change": "+0.5%",
-        "asOf": "Dec 24, 2026, 13:17 UTC",
+        "value": "$3,596.64/oz",
+        "change": "−1.2%",
+        "asOf": "Dec 28, 2026, 11:56 UTC; spot intraday",
         "meaning": "Non-yielding safe-haven asset; also sensitive to real yields and the dollar.",
-        "source": "Reuters via MarketScreener",
-        "url": "https://www.marketscreener.com/news/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns-ce7959dbd881f721"
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/"
       },
       {
         "group": "Commodities & crypto",
         "name": "Bitcoin",
-        "value": "$49,790.90",
-        "change": "+0.9% vs Dec 26, 7 pm ET open",
-        "asOf": "Dec 27, 2026, 6 am ET (5–6 am hourly close)",
+        "value": "$48,201.87",
+        "change": "−2.2% vs Dec 27, 7 pm ET open",
+        "asOf": "Dec 28, 2026, 6 am ET (5–6 am hourly close)",
         "meaning": "Trades continuously; unlike US equities, it does not close for Christmas.",
         "source": "StatMuse Money",
-        "url": "https://www.statmuse.com/money/ask/chart-bitcoin"
+        "url": "https://www.statmuse.com/money/ask?q=bitcoin"
       }
     ],
     "watch": [
@@ -257,6 +257,6 @@
         "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
       }
     ],
-    "interview": "In 30 seconds, explain why stocks can rise while inflation remains elevated and employment softens. If a floating-rate borrower has $2 million of debt, a 25-basis-point rate increase adds $5,000 of annual interest, assuming the full increase passes through."
+    "interview": "In 30 seconds, explain why futures can fall before the cash market opens and why rising rate expectations can pressure gold and growth stocks. If $100 of cash flow is received in one year, its present value at 5% is $95.24 versus $94.34 at 6%, a decline of $0.90."
   }
 }
