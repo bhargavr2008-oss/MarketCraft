@@ -1,128 +1,115 @@
 {
-  "briefingDate": "2026-12-28",
+  "briefingDate": "2027-01-01",
   "items": [
     {
+      "category": "Finance",
+      "source": "Reuters via Yahoo Finance",
+      "title": "Fed minutes show most officials leaning toward further rate increases in 2027",
+      "date": "2026-12-30T20:49:00Z",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-detail-debate-over-110136021.html",
+      "description": "Minutes published Wednesday from the Federal Reserve's December 8–9 meeting indicate that almost every policymaker expected additional rate increases to be needed during 2027. Officials had voted unanimously at that meeting to lift the target range by a quarter point to 4.00–4.25%. Core PCE inflation, which leaves out food and energy, was running at 3.4% in November against a 2% goal, and most participants judged that progress had stalled. A couple were open to steps larger than a quarter point if inflation does not improve. The next policy meeting is January 26–27. Minutes describe an earlier discussion and do not commit the Fed to a decision.",
+      "meaning": "The Fed raises rates to make borrowing more expensive, which tends to cool spending and ease price pressure. Minutes are the detailed notes of a past meeting, released about three weeks later. They matter because they show how widely a view is shared, not just what was decided. Here the message is that officials were more worried about inflation staying high than about rates being too tight.",
+      "finance": "Higher expected policy rates can raise the discount rate used in a DCF and lower the present value of distant cash flows, so long-duration growth companies are often more sensitive. Floating-rate borrowers, including many leveraged buyouts, could face higher interest expense and weaker coverage ratios. Banks may earn more on loans while also facing higher deposit costs and credit risk. These are general relationships, not effects reported in the minutes.",
+      "watch": "December jobs report on January 8, upcoming CPI and PCE inflation releases, the January 26–27 FOMC decision, and 2-year Treasury yields.",
+      "interview": "A company has $500 million of floating-rate debt. If its rate rises by 0.25 percentage points and nothing else changes, annual interest expense increases by $1.25 million. Walk through the effect on pretax income, net income at a 25% tax rate (down about $0.94 million), and cash flow.",
+      "summaryType": "editorial"
+    },
+    {
+      "category": "Finance",
+      "source": "Reuters via Yahoo Finance",
+      "title": "US sets 15% tariff on refined copper imports from January 1, rising to 30% in 2028",
+      "date": "2026-12-31T10:33:00Z",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/copper-miners-rise-trump-announces-103355577.html",
+      "description": "President Donald Trump on Wednesday announced a 15% tariff on US imports of refined copper, effective January 1, 2027, with the rate scheduled to reach 30% a year later. Reuters reported that it applies to copper cathodes, wire bars, billets and unwrought alloys such as brass and bronze, while ores, concentrates and scrap are excluded. Copper on the London Metal Exchange was 2.6% higher at $12,321 a ton at 10:00 GMT Thursday after an earlier jump of as much as 9%. Shares of several producers rose in premarket trading, including Freeport-McMoRan and Southern Copper.",
+      "meaning": "A tariff is a tax paid when goods enter a country. Copper goes into wiring, motors, buildings and data centers, so a tax on imported refined metal can raise costs for US manufacturers that buy it. Producers with US output may benefit if domestic prices rise above prices elsewhere. Excluding ores and scrap means the tax falls on processed metal, not every form of copper.",
+      "finance": "For a US copper producer, an analyst might test higher realized prices against volumes and costs. For a manufacturer, the questions are how much copper it imports, whether it is hedged, and how much cost it can pass to customers. Because the rate is scheduled to double, models may need separate 2027 and 2028 assumptions. Premarket share moves reflect investor expectations, not reported earnings.",
+      "watch": "Official tariff text and any exemptions, the gap between US and London copper prices, producer guidance, manufacturers' pricing announcements, and possible trade responses.",
+      "interview": "A manufacturer imports $10 million of refined copper a year. At a 15% tariff the added cost is $1.5 million; at 30% it is $3.0 million. If it can pass 60% of the 15% cost to customers, how much does pretax profit fall, all else equal? Answer: $0.6 million.",
+      "summaryType": "editorial"
+    },
+    {
       "category": "Technology",
-      "source": "Reuters",
-      "title": "Trump says he will allow advanced AI chip export bill to become law without signing it",
-      "date": "2026-12-27T21:39:55Z",
-      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-      "description": "On Sunday, US President Donald Trump said he would permit legislation restricting Chinese access to advanced AI semiconductors to take effect without his signature, changing his position from Thursday when he said he would sign it. Congress had passed the legislation without opposition. The measure would strengthen oversight of advanced semiconductor exports, introduce chip tracking requirements and tighten rules involving equipment supplied by US allies. China reiterated its warning of possible countermeasures on Monday. The president's statement indicates his intended response, but the timing of enactment and the rules that companies would need to follow remain important subsequent developments.",
-      "meaning": "Semiconductor manufacturers sell into many countries, and their access to those customers can depend on government permissions. An export restriction can reduce the markets a chip company can serve even when demand for its products is strong. A trading relationship can also have separate rules for tariffs and technology exports, so progress in one area does not eliminate all risks in the other.",
-      "finance": "For a chipmaker, analysts might estimate the part of revenue exposed to the affected products and regions, then test scenarios for lost sales, alternative demand and compliance costs. The effects on operating profit could be larger or smaller than the revenue effect depending on the margins of restricted products and the ability to redirect capacity. These are possible financial consequences, rather than quantified losses announced by the affected companies.",
-      "watch": "Formal enactment, Commerce Department guidance, effective dates and licensing rules, company revenue guidance, customer orders and any confirmed Chinese trade response.",
-      "interview": "A hypothetical chipmaker earns $10 billion in revenue, of which $2 billion comes from affected products. If half that exposed revenue is lost and none replaced, total revenue would decline by $1 billion, or 10%. What cost information would you need to estimate the profit impact?",
-      "summaryType": "editorial"
-    },
-    {
-      "category": "Finance",
-      "source": "Reuters",
-      "title": "Prysmian agrees to purchase TKH Group’s optical fiber business at €225 million enterprise value",
-      "date": "2026-12-28T08:30:55Z",
-      "url": "https://www.reuters.com/technology/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-2026-12-28/",
-      "description": "Italian cable manufacturer Prysmian announced on Monday an agreement to acquire the optical fiber activities of Dutch company TKH Group and associated assets. Prysmian's announcement gives the transaction an enterprise value of €225 million, with the final payment subject to closing adjustments for cash, debt and normalized working capital. The operations are expected to generate €126 million in revenue and €33 million in EBITDA in 2026. Prysmian said the transaction would add capacity for serving large data center customers. The company expects to complete the acquisition during the first half of 2027, subject to regulatory and other closing conditions.",
-      "meaning": "Large data centers rely on fiber-optic connections to transfer information. Rather than building every additional manufacturing facility itself, a company can acquire an existing business with production assets and experience. In this transaction the €225 million figure values the operating business as an enterprise. The final amount paid to the seller can differ from enterprise value if closing cash, debt or working capital adjustments are required.",
-      "finance": "Using the stated 2026 EBITDA estimate, the headline enterprise value implies a valuation of roughly 6.8 times EBITDA. That ratio can help compare acquisitions, but it does not alone show whether the price is attractive. An analyst would also consider the consistency of EBITDA definitions, customer contracts, capital expenditure, expected demand, integration costs and potential cost savings. The announced revenue and EBITDA are estimates, not audited full-year results.",
-      "watch": "Actual 2026 financial results, approval and closing announcements, working capital adjustments, data center customer contracts, integration costs and manufacturing capacity utilization.",
-      "interview": "Calculate the transaction EV/EBITDA multiple: €225m ÷ €33m ≈ 6.8x. Calculate expected EBITDA margin: €33m ÷ €126m ≈ 26.2%. Explain why EBITDA is different from free cash flow.",
-      "summaryType": "editorial"
-    },
-    {
-      "category": "Finance",
-      "source": "Reuters",
-      "title": "Major Chinese banks reportedly plan larger 2027 cybersecurity budgets",
-      "date": "2026-12-28T08:50:14Z",
-      "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/",
-      "description": "Reuters reported on Monday that three of China's largest state-owned banks, Industrial and Commercial Bank of China, Agricultural Bank of China and China Construction Bank, plan to raise security spending by approximately 10% to 15% in 2027, according to people familiar with their plans. The spending would cover system improvements, stronger controls and trials of encryption designed to resist future quantum computing threats. Reuters also identified procurement notices from several other Chinese banks seeking related products or services. The three major lenders had not immediately commented, and the reported budget plans should not be treated as officially confirmed amounts.",
-      "meaning": "Banks depend on secure computer systems to process payments, store customer information and maintain public confidence. New technologies can make existing defenses less effective, prompting banks to spend on prevention instead of waiting until a problem occurs. Quantum-resistant encryption is intended to help protect information against future advances in computing. Such investments may be necessary even if they do not directly create new revenue.",
-      "finance": "Higher security spending could reduce banks' near-term profitability when expenses rise faster than revenue. Some purchases may qualify as capital investment rather than immediate expenses, depending on accounting rules and the assets involved. Stronger defenses may also reduce future losses from disruptions, fraud or remedial work. For cybersecurity vendors, higher customer budgets could mean additional orders, but contracts must actually be awarded before anticipated demand becomes recognized revenue.",
-      "watch": "Bank annual reports and 2027 budget guidance, procurement awards, technology spending disclosures, recognized operating expenses, capitalized software and verified security incident costs.",
-      "interview": "If a bank's annual cybersecurity budget is ¥200 million and rises by 15%, the new budget is ¥230 million, an increase of ¥30 million. If all of that increase were expensed, what would happen to pretax profit, all else equal? It would fall by ¥30 million.",
-      "summaryType": "editorial"
-    },
-    {
-      "category": "Finance",
-      "source": "Reuters",
-      "title": "Bank of Japan’s December meeting summary reveals debate over yen weakness and inflation",
-      "date": "2026-12-28T00:15:31Z",
-      "url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/",
-      "description": "A summary published Monday of the Bank of Japan's December 17–18 policy meeting showed concern about the effect of a weaker yen on domestic inflation. Some participants emphasized the risk that currency depreciation and higher import costs could increase prices further, while others warned about fragile consumption and the effect of financial market volatility. The bank raised its policy rate to 1.5% in December, according to Reuters, but the discussion showed differing views about the timing of further increases. The next policy meeting is scheduled for January 21–22. The summary describes views from an earlier meeting rather than a new rate decision.",
-      "meaning": "When the yen weakens against the dollar, Japanese businesses importing goods priced in dollars may need more yen to buy the same quantity. This can increase production costs and consumer prices. Japanese exporters earning dollars may benefit when converting overseas sales into yen. A central bank considers these effects alongside domestic wages, spending and economic growth when deciding whether borrowing costs should rise.",
-      "finance": "Currency changes can affect a multinational company's translated revenue and actual operating costs in different ways. A Japanese importer without hedges could suffer lower margins if it cannot pass higher import prices to customers. A stronger rate outlook may also change bond prices and the cost of financing. An analyst should examine the company's net currency exposure, hedging arrangements and pricing power rather than assume all Japanese businesses benefit from a weaker yen.",
-      "watch": "January 21–22 policy meeting, Japanese CPI and wages, yen-dollar exchange rate, government bond yields, household consumption and central bank communications.",
-      "interview": "A Japanese company buys $1 million of imported components. If the exchange rate moves from ¥150 to ¥160 per dollar, the yen cost rises from ¥150 million to ¥160 million, or about 6.7%. How could currency hedging reduce that uncertainty?",
+      "source": "KED Global",
+      "title": "Nvidia reportedly set to fund $6.8 billion expansion of AI chip substrate capacity in South Korea",
+      "date": "2026-12-31T06:54:00Z",
+      "url": "https://www.kedglobal.com/corporate-investment/newsView/ked202612310010",
+      "description": "South Korean business outlet KED Global reported Thursday that Nvidia is set to invest about 9 trillion won, or $6.8 billion, to expand production of advanced chip packaging substrates at Samsung Electro-Mechanics. The report describes new factories in the cities of Sejong and Busan. The product involved, known as FC-BGA, is the layered board that connects a processor to the rest of a system. Other coverage of the report said that an agreement could be signed in January and that neither company had confirmed the amount. The figure should therefore be treated as reported, not announced.",
+      "meaning": "An AI chip cannot work alone. It sits on a specialized board, called a substrate, that carries power and signals. If too few substrates are made, finished chips can be delayed even when the chips themselves are ready. By helping pay for a supplier's factories, a chip designer can try to secure enough parts for future products. The supplier gains funding and a committed customer.",
+      "finance": "Funding a supplier uses cash today in exchange for more dependable supply later. The accounting depends on the structure: a prepayment, a loan and an equity stake appear differently on the balance sheet. An analyst would weigh the outlay against the revenue protected from shortages. For the supplier, customer-funded capacity can limit its own borrowing but increases reliance on one buyer. The terms have not been confirmed.",
+      "watch": "Any signed agreement or company filing, the structure of the funding, construction and production dates, and substrate supply comments from other chip companies.",
+      "interview": "A customer prepays a supplier $100 million for future components. On the customer's side, cash falls by $100 million and a prepaid asset rises by $100 million, with no immediate effect on net income. What changes on the three statements when the components are delivered and later sold?",
       "summaryType": "editorial"
     }
   ],
   "marketPulse": {
-    "date": "2026-12-28",
-    "status": "Monday, December 28: US regular cash equity markets have not opened yet; the scheduled session runs 9:30 am–4 pm ET. The latest completed cash-equity session was Thursday, December 24 (1 pm ET early close), followed by the Christmas holiday and weekend. Today's commodity, currency and crypto quotes are separate dated intraday observations, not settlement prices.",
-    "headline": "US equities head into the reopening with softer index futures and a stronger dollar as investors reassess chip export restrictions and await Wednesday's Fed minutes.",
+    "date": "2027-01-01",
+    "status": "Friday, January 1: US stock markets are closed for New Year's Day. The latest completed session was Thursday, December 31, 2026. Regular trading resumes Monday, January 4, 9:30 am–4 pm ET. Bitcoin trades through the holiday, so its quote is dated separately.",
+    "headline": "US stocks ended 2026 with a fourth straight daily loss as oil and Treasury yields jumped, though the S&P 500 still gained about 6.1% for the year.",
     "drivers": [
-      "Reuters reported S&P 500 futures down 0.5% and Nasdaq-100 futures down 1% Monday morning amid renewed concerns about advanced AI chip export rules; these are futures, not cash index returns.",
-      "The dollar strengthened as investors sought safety and considered the prospect of further Fed tightening; spot gold was down 1.2% at 11:56 UTC (Reuters).",
-      "Oil futures were mixed at 11:09 UTC as traders evaluated geopolitical uncertainty and possible diplomatic talks; Brent was down 0.19% and WTI up 0.05% (Reuters)."
+      "Oil rose sharply on December 31 after a New York Times report, cited by Reuters, that the US was weighing new strikes on Iran; the report said no final decision had been made.",
+      "Treasury yields climbed, with the 10-year ending at 5.21% and the 2-year at 4.98%, after Fed minutes showed broad support for more rate increases.",
+      "Copper producers gained after the US announced a 15% tariff on refined copper imports from January 1, 2027."
     ],
     "metrics": [
       {
         "group": "Equities",
         "name": "S&P 500",
-        "value": "7,430.93",
-        "change": "+0.7%",
-        "asOf": "Dec 24, 2026 close",
+        "value": "7,265.61",
+        "change": "−0.90%",
+        "asOf": "Dec 31, 2026 close",
         "meaning": "Broad benchmark for large US companies.",
-        "source": "AP",
-        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+        "source": "Stock Titan",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
       },
       {
         "group": "Equities",
         "name": "Nasdaq Composite",
-        "value": "25,187.15",
-        "change": "+0.6%",
-        "asOf": "Dec 24, 2026 close",
+        "value": "24,493.17",
+        "change": "−0.96%",
+        "asOf": "Dec 31, 2026 close",
         "meaning": "Technology-heavy equity benchmark.",
-        "source": "AP",
-        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+        "source": "Stock Titan",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
       },
       {
         "group": "Equities",
         "name": "Dow Jones",
-        "value": "50,539.15",
-        "change": "+0.9%",
-        "asOf": "Dec 24, 2026 close",
+        "value": "49,520.78",
+        "change": "−0.88%",
+        "asOf": "Dec 31, 2026 close",
         "meaning": "30 major US blue-chip companies; price weighted.",
-        "source": "AP",
-        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+        "source": "Stock Titan",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
       },
       {
         "group": "Equities",
         "name": "Russell 2000",
-        "value": "2,701.40",
-        "change": "+0.5%",
-        "asOf": "Dec 24, 2026 close",
+        "value": "2,621.44",
+        "change": "−0.90%",
+        "asOf": "Dec 31, 2026 close",
         "meaning": "Smaller US companies; sensitive to funding costs and domestic growth.",
-        "source": "AP",
-        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+        "source": "Portfolio Terminal",
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-31-2026"
       },
       {
         "group": "Rates & macro",
         "name": "10-year Treasury",
-        "value": "5.04%",
+        "value": "5.21%",
         "change": "",
-        "asOf": "Dec 24, 2026 Treasury daily rate",
+        "asOf": "Dec 31, 2026 close",
         "meaning": "Long-term borrowing benchmark; relevant to DCF discount rates.",
-        "source": "US Treasury",
-        "url": "https://home.treasury.gov/"
+        "source": "Advisor Perspectives",
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
       },
       {
         "group": "Rates & macro",
         "name": "2-year Treasury",
-        "value": "4.85%",
+        "value": "4.98%",
         "change": "",
-        "asOf": "Dec 24, 2026 Treasury daily rate",
+        "asOf": "Dec 31, 2026 close",
         "meaning": "Sensitive to expected near-term central bank policy.",
-        "source": "US Treasury",
-        "url": "https://home.treasury.gov/"
+        "source": "Advisor Perspectives",
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
       },
       {
         "group": "Rates & macro",
@@ -177,74 +164,69 @@
       {
         "group": "Risk & FX",
         "name": "VIX",
-        "value": "14.82",
-        "change": "−0.86 index points (Cboe reported net change)",
-        "asOf": "Dec 24, 2026, 1:15 pm ET (delayed quote)",
+        "value": "17.69",
+        "change": "+5.17%",
+        "asOf": "Dec 31, 2026 close",
         "meaning": "Option-implied expected volatility over about 30 days.",
-        "source": "Cboe",
-        "url": "https://www.cboe.com/data/quotes/vix/metrics/"
+        "source": "The Fed Up Report",
+        "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ebf"
       },
       {
         "group": "Risk & FX",
         "name": "US dollar index",
-        "value": "106.37",
-        "change": "+0.2%",
-        "asOf": "Dec 28, 2026; Reuters Monday premarket report",
+        "value": "107.45",
+        "change": "",
+        "asOf": "Dec 31, 2026, 22:44 GMT quote; not a settlement",
         "meaning": "Tracks the dollar against a basket of major currencies; FX affects global earnings.",
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+        "source": "The Edge",
+        "url": "https://edgeconsultancykw.com/annual-commodities-summary-2026/"
       },
       {
         "group": "Commodities & crypto",
         "name": "WTI crude",
-        "value": "$80.97/bbl",
-        "change": "+0.05%",
-        "asOf": "Dec 28, 2026, 11:09 UTC; futures intraday",
+        "value": "$80.87/bbl",
+        "change": "+5.91%",
+        "asOf": "Dec 31, 2026 settlement; February contract",
         "meaning": "US oil benchmark; affects energy producers and transport costs.",
-        "source": "Reuters",
-        "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+        "source": "The Circuitry",
+        "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
       },
       {
         "group": "Commodities & crypto",
         "name": "Brent crude",
-        "value": "$90.63/bbl",
-        "change": "−0.19%",
-        "asOf": "Dec 28, 2026, 11:09 UTC; futures intraday",
+        "value": "$90.33/bbl",
+        "change": "+7.13%",
+        "asOf": "Dec 31, 2026 settlement; March contract",
         "meaning": "Global oil benchmark; a supply and inflation signal.",
-        "source": "Reuters",
-        "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+        "source": "The Circuitry",
+        "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
       },
       {
         "group": "Commodities & crypto",
         "name": "Spot gold",
-        "value": "$3,596.64/oz",
-        "change": "−1.2%",
-        "asOf": "Dec 28, 2026, 11:56 UTC; spot intraday",
+        "value": "$3,571.76/oz",
+        "change": "+1.3%",
+        "asOf": "Dec 31, 2026, 12:17 am ET; spot intraday",
         "meaning": "Non-yielding safe-haven asset; also sensitive to real yields and the dollar.",
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/"
+        "source": "Canadian Mining Report, citing Reuters",
+        "url": "https://www.canadianminingreport.com/blog/overnight-markets-december-31-2026-copper-surges-on-new-us-tariff-oil-rebounds-on-iran-strike-report-and-asia-ends-the-year"
       },
       {
         "group": "Commodities & crypto",
         "name": "Bitcoin",
-        "value": "$48,201.87",
-        "change": "−2.2% vs Dec 27, 7 pm ET open",
-        "asOf": "Dec 28, 2026, 6 am ET (5–6 am hourly close)",
+        "value": "About $49,400",
+        "change": "−2.9% over 24 hours",
+        "asOf": "Jan 1, 2027, about 8:10 am ET",
         "meaning": "Trades continuously; unlike US equities, it does not close for Christmas.",
-        "source": "StatMuse Money",
-        "url": "https://www.statmuse.com/money/ask?q=bitcoin"
+        "source": "The Company Chronicle",
+        "url": "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027"
       }
     ],
     "watch": [
       {
-        "date": "Dec 28, 2026",
-        "event": "US equities reopen at 9:30 am ET; observe market breadth, liquidity and technology sentiment.",
+        "date": "Jan 4, 2027",
+        "event": "US stock markets reopen at 9:30 am ET after the New Year holiday.",
         "url": "https://www.nyse.com/trade/hours-calendars?os=os%2F"
-      },
-      {
-        "date": "Dec 30, 2026",
-        "event": "FOMC minutes at 2 pm ET; look for how policymakers weighed inflation and employment.",
-        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
       },
       {
         "date": "Jan 5, 2027",
@@ -253,10 +235,15 @@
       },
       {
         "date": "Jan 8, 2027",
-        "event": "December employment report at 8:30 am ET; compare payroll growth and unemployment to November.",
+        "event": "December employment report at 8:30 am ET; compare payrolls and unemployment with November.",
         "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+      },
+      {
+        "date": "Jan 26–27, 2027",
+        "event": "Next Federal Reserve policy meeting.",
+        "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-detail-debate-over-110136021.html"
       }
     ],
-    "interview": "In 30 seconds, explain why futures can fall before the cash market opens and why rising rate expectations can pressure gold and growth stocks. If $100 of cash flow is received in one year, its present value at 5% is $95.24 versus $94.34 at 6%, a decline of $0.90."
+    "interview": "In 30 seconds, explain how a jump in oil can push Treasury yields up and growth stocks down. Then calculate: $100 received in 10 years is worth $66.40 today at 4.18% and $60.18 at 5.21%, a decline of $6.22."
   }
 }
