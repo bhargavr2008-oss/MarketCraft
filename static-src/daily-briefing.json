@@ -1,54 +1,67 @@
 {
-  "briefingDate": "2027-01-01",
+  "briefingDate": "2027-01-02",
   "items": [
     {
       "category": "Finance",
-      "source": "Reuters via Yahoo Finance",
-      "title": "Fed minutes show most officials leaning toward further rate increases in 2027",
-      "date": "2026-12-30T20:49:00Z",
-      "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-detail-debate-over-110136021.html",
-      "description": "Minutes published Wednesday from the Federal Reserve's December 8–9 meeting indicate that almost every policymaker expected additional rate increases to be needed during 2027. Officials had voted unanimously at that meeting to lift the target range by a quarter point to 4.00–4.25%. Core PCE inflation, which leaves out food and energy, was running at 3.4% in November against a 2% goal, and most participants judged that progress had stalled. A couple were open to steps larger than a quarter point if inflation does not improve. The next policy meeting is January 26–27. Minutes describe an earlier discussion and do not commit the Fed to a decision.",
-      "meaning": "The Fed raises rates to make borrowing more expensive, which tends to cool spending and ease price pressure. Minutes are the detailed notes of a past meeting, released about three weeks later. They matter because they show how widely a view is shared, not just what was decided. Here the message is that officials were more worried about inflation staying high than about rates being too tight.",
-      "finance": "Higher expected policy rates can raise the discount rate used in a DCF and lower the present value of distant cash flows, so long-duration growth companies are often more sensitive. Floating-rate borrowers, including many leveraged buyouts, could face higher interest expense and weaker coverage ratios. Banks may earn more on loans while also facing higher deposit costs and credit risk. These are general relationships, not effects reported in the minutes.",
-      "watch": "December jobs report on January 8, upcoming CPI and PCE inflation releases, the January 26–27 FOMC decision, and 2-year Treasury yields.",
-      "interview": "A company has $500 million of floating-rate debt. If its rate rises by 0.25 percentage points and nothing else changes, annual interest expense increases by $1.25 million. Walk through the effect on pretax income, net income at a 25% tax rate (down about $0.94 million), and cash flow.",
-      "summaryType": "editorial"
-    },
-    {
-      "category": "Finance",
-      "source": "Reuters via Yahoo Finance",
-      "title": "US sets 15% tariff on refined copper imports from January 1, rising to 30% in 2028",
-      "date": "2026-12-31T10:33:00Z",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/copper-miners-rise-trump-announces-103355577.html",
-      "description": "President Donald Trump on Wednesday announced a 15% tariff on US imports of refined copper, effective January 1, 2027, with the rate scheduled to reach 30% a year later. Reuters reported that it applies to copper cathodes, wire bars, billets and unwrought alloys such as brass and bronze, while ores, concentrates and scrap are excluded. Copper on the London Metal Exchange was 2.6% higher at $12,321 a ton at 10:00 GMT Thursday after an earlier jump of as much as 9%. Shares of several producers rose in premarket trading, including Freeport-McMoRan and Southern Copper.",
-      "meaning": "A tariff is a tax paid when goods enter a country. Copper goes into wiring, motors, buildings and data centers, so a tax on imported refined metal can raise costs for US manufacturers that buy it. Producers with US output may benefit if domestic prices rise above prices elsewhere. Excluding ores and scrap means the tax falls on processed metal, not every form of copper.",
-      "finance": "For a US copper producer, an analyst might test higher realized prices against volumes and costs. For a manufacturer, the questions are how much copper it imports, whether it is hedged, and how much cost it can pass to customers. Because the rate is scheduled to double, models may need separate 2027 and 2028 assumptions. Premarket share moves reflect investor expectations, not reported earnings.",
-      "watch": "Official tariff text and any exemptions, the gap between US and London copper prices, producer guidance, manufacturers' pricing announcements, and possible trade responses.",
-      "interview": "A manufacturer imports $10 million of refined copper a year. At a 15% tariff the added cost is $1.5 million; at 30% it is $3.0 million. If it can pass 60% of the 15% cost to customers, how much does pretax profit fall, all else equal? Answer: $0.6 million.",
+      "source": "Reuters via AOL",
+      "title": "New US and Israeli strikes on Iran raise the risk of another oil price jump",
+      "date": "2027-01-02T08:31:00Z",
+      "url": "https://www.aol.com/articles/renewed-attacks-iran-put-fresh-042517000.html",
+      "description": "US and Israeli air strikes hit Iran on Friday, January 1, escalating a war that began in late February 2026. Reuters reported that Iran's Revolutionary Guards then said tankers would be barred from oil terminals in the Gulf and Gulf of Oman from Saturday evening Tehran time. Main oil futures markets were shut for the holiday and weekend. In the last session, December 31, Brent settled 7.1% higher at $90.33 a barrel and WTI rose 5.9% to $80.87. WTI then climbed nearly 8% on IG's weekend platform, which is an indication, not an official settlement. One Phillip Nova analyst said a move toward $100 Brent could not be ruled out.",
+      "meaning": "About a fifth of the world's oil moved through the Strait of Hormuz before the war, so threats to ships there affect prices everywhere. Traders react to the chance of lost supply before any barrels go missing. That extra amount is often called a risk premium. Because the main markets were closed when the strikes happened, the first full reaction will come when trading resumes.",
+      "finance": "Higher oil can lift revenue for producers while raising costs for airlines, shippers and chemical makers. If it feeds inflation, investors may expect higher interest rates, which increases discount rates and lowers the present value of future cash flows. An analyst would usually test several oil price scenarios instead of assuming a spike lasts. These are general relationships; the size and length of any move are not yet known.",
+      "watch": "Oil futures when trading resumes, tanker traffic through Hormuz, any damage to export facilities, official statements from the parties, and airline or energy company guidance.",
+      "interview": "An airline uses fuel equal to 10 million barrels of oil a year. If oil rises by $6.01 a barrel and fuel prices move one for one, annual cost rises by $60.1 million. If 40% is hedged, how much is exposed? Answer: 60% of $60.1 million, or about $36.1 million before tax.",
       "summaryType": "editorial"
     },
     {
       "category": "Technology",
-      "source": "KED Global",
-      "title": "Nvidia reportedly set to fund $6.8 billion expansion of AI chip substrate capacity in South Korea",
-      "date": "2026-12-31T06:54:00Z",
-      "url": "https://www.kedglobal.com/corporate-investment/newsView/ked202612310010",
-      "description": "South Korean business outlet KED Global reported Thursday that Nvidia is set to invest about 9 trillion won, or $6.8 billion, to expand production of advanced chip packaging substrates at Samsung Electro-Mechanics. The report describes new factories in the cities of Sejong and Busan. The product involved, known as FC-BGA, is the layered board that connects a processor to the rest of a system. Other coverage of the report said that an agreement could be signed in January and that neither company had confirmed the amount. The figure should therefore be treated as reported, not announced.",
-      "meaning": "An AI chip cannot work alone. It sits on a specialized board, called a substrate, that carries power and signals. If too few substrates are made, finished chips can be delayed even when the chips themselves are ready. By helping pay for a supplier's factories, a chip designer can try to secure enough parts for future products. The supplier gains funding and a committed customer.",
-      "finance": "Funding a supplier uses cash today in exchange for more dependable supply later. The accounting depends on the structure: a prepayment, a loan and an equity stake appear differently on the balance sheet. An analyst would weigh the outlay against the revenue protected from shortages. For the supplier, customer-funded capacity can limit its own borrowing but increases reliance on one buyer. The terms have not been confirmed.",
-      "watch": "Any signed agreement or company filing, the structure of the funding, construction and production dates, and substrate supply comments from other chip companies.",
-      "interview": "A customer prepays a supplier $100 million for future components. On the customer's side, cash falls by $100 million and a prepaid asset rises by $100 million, with no immediate effect on net income. What changes on the three statements when the components are delivered and later sold?",
+      "source": "Reuters via Business Recorder",
+      "title": "US limits on China's access to AI chips become law without Trump's signature",
+      "date": "2027-01-02T10:49:01+05:00",
+      "url": "https://www.brecorder.com/news/40456447/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal",
+      "description": "A US law tightening limits on China's access to advanced chip technology has taken effect after President Trump neither signed nor vetoed it by the January 1 deadline, Reuters reported. Congress passed the measure unanimously in December following a scandal involving Nvidia. It requires companies to track chips to prevent smuggling and adds restrictions on chipmaking equipment that US allies sell to China. Reuters said sales at companies including AMD, Broadcom and ASML could be hurt. Beijing has said the law would severely damage relations and that it will take countermeasures. A recent six-month trade truce extension does not cover export controls, according to a senior US official.",
+      "meaning": "Export controls are rules about what companies may sell to buyers in certain countries. Here the aim is to keep the most capable AI chips, and the machines that make them, out of China. In the US, a bill can become law without a signature if the president does not veto it in time. Putting limits into law also makes them harder to reverse than a rule written by an agency.",
+      "finance": "For a chip company, an analyst might lower assumed China revenue, add compliance and tracking costs, and consider whether demand elsewhere fills the gap. Lost sales often hurt profit more than revenue when many costs are fixed. Policy uncertainty can also justify a wider range of scenarios. The actual effect will depend on how the Commerce Department writes the detailed rules, and on any Chinese response.",
+      "watch": "Commerce Department rules and deadlines, any Chinese countermeasures including rare earth limits, China revenue disclosures in upcoming earnings, and decisions by allied governments.",
+      "interview": "A chip company has $20 billion of revenue, 10% of it from China. If it loses half of its China sales and earns a 60% gross margin, what changes? Answer: revenue falls by $1 billion, or 5%, and gross profit falls by $600 million, all else equal. Why might operating profit fall by a larger percentage?",
+      "summaryType": "editorial"
+    },
+    {
+      "category": "Technology",
+      "source": "Yonhap via The Korea Herald",
+      "title": "South Korea's December exports hit a record $141.3 billion as chip shipments surge",
+      "date": "2027-01-01T11:46:17+09:00",
+      "url": "https://www.koreaherald.com/article/10985947",
+      "description": "South Korea's exports reached a record $141.3 billion in December, up 103.3% from a year earlier, according to trade ministry data reported on January 1. Semiconductor exports rose 258% to $74.45 billion, more than half of the monthly total. Imports grew 39% to $79.72 billion, leaving a trade surplus of $61.58 billion. For all of 2026, exports increased 68% to $1.19 trillion, the first time the country has passed $1 trillion in a year. Shipments to China and the United States both more than doubled in December. The ministry warned that protectionism, supply chain changes and geopolitical uncertainty are risks for 2027.",
+      "meaning": "South Korea is home to major memory chip makers and publishes trade figures very early each month. That makes the data a useful quick check on global technology demand. The total is strong, but it leans heavily on one product. Car exports, for example, grew only 5.1%. When one industry drives most of the growth, a downturn in that industry can affect the whole economy.",
+      "finance": "Export value equals price times volume, so the increase does not show how many more chips were shipped. An analyst would separate the two, because price-led gains can reverse quickly when supply catches up. Memory makers have high fixed costs, so rising prices can expand margins sharply and falling prices can shrink them just as fast. Using peak-year earnings in a valuation multiple can make a cyclical company look cheaper than it is.",
+      "watch": "January's early export data, memory contract prices, chipmakers' spending plans and quarterly results, and any new US or EU trade measures.",
+      "interview": "Chips were $74.45 billion of $141.3 billion in exports. What share is that? Answer: about 52.7%. Then explain why a memory chip maker may trade at a low P/E multiple when its earnings are near a cyclical peak.",
+      "summaryType": "editorial"
+    },
+    {
+      "category": "Finance",
+      "source": "Reuters via The Daily Record",
+      "title": "Global M&A reached $5.2 trillion in 2026 as megadeals dominated",
+      "date": "2026-12-31T10:00:07Z",
+      "url": "https://thedailyrecord.com/2026/12/31/megadeals-mergers-acquisitions-2027/",
+      "description": "Global merger and acquisition value rose 15% to $5.2 trillion in 2026 through December 29, according to LSEG data in a Reuters analysis published December 31. Deals worth more than $5 billion reached record highs. Cross-border activity grew 26% to $1.76 trillion, and software deals increased 48% to $564 billion. Large transactions included SpaceX's $250 billion acquisition of xAI and NextEra's $67 billion agreement for Dominion Energy. Not every deal was well received: shares of Marvell and Lumentum have both dropped more than 14% since their all-stock combination was announced on November 2. Bankers quoted by Reuters expect activity to stay strong in 2027, which is a forecast.",
+      "meaning": "M&A means companies buying or combining with other companies. Total value can rise because more deals happen, or because a few very large ones do. This year the biggest transactions mattered a great deal. Companies often buy to gain scale, technology or customers faster than they could build them. An announced deal is not finished: shareholders and regulators may still need to approve it, and that can take more than a year.",
+      "finance": "In an all-stock deal, the target's holders receive acquirer shares, so the value of the offer usually moves with the acquirer's price unless there is a collar or another protection. Analysts compare the premium paid with the present value of expected synergies. With Treasury yields above 5%, debt-funded deals need stronger cash flows to cover interest. Headline totals do not show whether individual deals created value.",
+      "watch": "Regulatory decisions on pending megadeals, shareholder votes, borrowing costs, private equity exits, and first-quarter deal announcements.",
+      "interview": "An acquirer offers 0.5 of its shares for each target share, and its stock trades at $200. The offer is worth $100. If the acquirer's stock falls 14% to $172, what is the offer worth now? Answer: $86. How could a collar or a cash component change the risk for the target's shareholders?",
       "summaryType": "editorial"
     }
   ],
   "marketPulse": {
-    "date": "2027-01-01",
-    "status": "Friday, January 1: US stock markets are closed for New Year's Day. The latest completed session was Thursday, December 31, 2026. Regular trading resumes Monday, January 4, 9:30 am–4 pm ET. Bitcoin trades through the holiday, so its quote is dated separately.",
-    "headline": "US stocks ended 2026 with a fourth straight daily loss as oil and Treasury yields jumped, though the S&P 500 still gained about 6.1% for the year.",
+    "date": "2027-01-02",
+    "status": "Saturday, January 2: US stock and bond markets are closed for the weekend after Friday's New Year's Day holiday. The latest completed session was Thursday, December 31, 2026. Regular stock trading resumes Monday, January 4, 9:30 am–4 pm ET. Bitcoin trades through the weekend, so its quote is dated separately.",
+    "headline": "Markets are closed after new US and Israeli strikes on Iran, so Thursday's closing prices do not yet reflect them; Bitcoin, which trades all weekend, was down about 4.6% over 24 hours.",
     "drivers": [
-      "Oil rose sharply on December 31 after a New York Times report, cited by Reuters, that the US was weighing new strikes on Iran; the report said no final decision had been made.",
-      "Treasury yields climbed, with the 10-year ending at 5.21% and the 2-year at 4.98%, after Fed minutes showed broad support for more rate increases.",
-      "Copper producers gained after the US announced a 15% tariff on refined copper imports from January 1, 2027."
+      "Oil is the main question for Monday: Brent settled at $90.33 on December 31, before the strikes, and some analysts told Reuters a move toward $100 is possible.",
+      "Treasury yields jumped on December 31, with the 2-year and 10-year each up 15 basis points, and markets remain focused on possible further Fed rate increases.",
+      "New US limits on advanced chip exports to China are now law, adding a policy question for semiconductor shares when trading resumes."
     ],
     "metrics": [
       {
@@ -58,8 +71,8 @@
         "change": "−0.90%",
         "asOf": "Dec 31, 2026 close",
         "meaning": "Broad benchmark for large US companies.",
-        "source": "Stock Titan",
-        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        "source": "CEO Economy",
+        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
       },
       {
         "group": "Equities",
@@ -68,8 +81,8 @@
         "change": "−0.96%",
         "asOf": "Dec 31, 2026 close",
         "meaning": "Technology-heavy equity benchmark.",
-        "source": "Stock Titan",
-        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        "source": "CEO Economy",
+        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
       },
       {
         "group": "Equities",
@@ -78,8 +91,8 @@
         "change": "−0.88%",
         "asOf": "Dec 31, 2026 close",
         "meaning": "30 major US blue-chip companies; price weighted.",
-        "source": "Stock Titan",
-        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        "source": "CEO Economy",
+        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
       },
       {
         "group": "Equities",
@@ -88,28 +101,28 @@
         "change": "−0.90%",
         "asOf": "Dec 31, 2026 close",
         "meaning": "Smaller US companies; sensitive to funding costs and domestic growth.",
-        "source": "Portfolio Terminal",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-31-2026"
+        "source": "CEO Economy",
+        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
       },
       {
         "group": "Rates & macro",
         "name": "10-year Treasury",
         "value": "5.21%",
-        "change": "",
-        "asOf": "Dec 31, 2026 close",
+        "change": "+15 bps",
+        "asOf": "Dec 31, 2026; Treasury par yield curve",
         "meaning": "Long-term borrowing benchmark; relevant to DCF discount rates.",
-        "source": "Advisor Perspectives",
-        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
+        "source": "The Edge, citing US Treasury",
+        "url": "https://edgeconsultancykw.com/us-market-wrap-31-december-2026/"
       },
       {
         "group": "Rates & macro",
         "name": "2-year Treasury",
         "value": "4.98%",
-        "change": "",
-        "asOf": "Dec 31, 2026 close",
+        "change": "+15 bps",
+        "asOf": "Dec 31, 2026; Treasury par yield curve",
         "meaning": "Sensitive to expected near-term central bank policy.",
-        "source": "Advisor Perspectives",
-        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
+        "source": "The Edge, citing US Treasury",
+        "url": "https://edgeconsultancykw.com/us-market-wrap-31-december-2026/"
       },
       {
         "group": "Rates & macro",
@@ -119,7 +132,7 @@
         "asOf": "Dec 9, 2026 decision",
         "meaning": "The policy range influences short-term financing costs.",
         "source": "Federal Reserve",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
+        "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
       },
       {
         "group": "Rates & macro",
@@ -127,9 +140,19 @@
         "value": "3.4% YoY",
         "change": "+0.2% MoM",
         "asOf": "November 2026; released Dec 23, 2026",
-        "meaning": "Inflation excluding food and energy; one of the Fed's key signals.",
+        "meaning": "PCE prices excluding food and energy; the Fed's 2% goal is set on overall PCE inflation.",
         "source": "BEA",
-        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      },
+      {
+        "group": "Rates & macro",
+        "name": "Core CPI inflation",
+        "value": "2.9% YoY",
+        "change": "+0.2% MoM",
+        "asOf": "November 2026; released Dec 10, 2026",
+        "meaning": "Consumer prices excluding food and energy; uses different weights from PCE, so the two can diverge.",
+        "source": "Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
       },
       {
         "group": "Rates & macro",
@@ -139,7 +162,7 @@
         "asOf": "Q3 2026; third estimate released Dec 23, 2026",
         "meaning": "Inflation-adjusted economic output growth, annualized from the prior quarter; not a daily market price.",
         "source": "BEA",
-        "url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+        "url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
       },
       {
         "group": "Rates & macro",
@@ -168,65 +191,65 @@
         "change": "+5.17%",
         "asOf": "Dec 31, 2026 close",
         "meaning": "Option-implied expected volatility over about 30 days.",
-        "source": "The Fed Up Report",
-        "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ebf"
+        "source": "CEO Economy",
+        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
       },
       {
         "group": "Risk & FX",
         "name": "US dollar index",
-        "value": "107.45",
-        "change": "",
-        "asOf": "Dec 31, 2026, 22:44 GMT quote; not a settlement",
+        "value": "107.44",
+        "change": "+0.41%",
+        "asOf": "Dec 31, 2026 close",
         "meaning": "Tracks the dollar against a basket of major currencies; FX affects global earnings.",
-        "source": "The Edge",
-        "url": "https://edgeconsultancykw.com/annual-commodities-summary-2026/"
+        "source": "Portfolio Terminal",
+        "url": "https://portfolio-terminal.com/markets/us-dollar-index"
       },
       {
         "group": "Commodities & crypto",
         "name": "WTI crude",
         "value": "$80.87/bbl",
-        "change": "+5.91%",
+        "change": "+5.9%",
         "asOf": "Dec 31, 2026 settlement; February contract",
         "meaning": "US oil benchmark; affects energy producers and transport costs.",
-        "source": "The Circuitry",
-        "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
+        "source": "Reuters via AOL",
+        "url": "https://www.aol.com/articles/renewed-attacks-iran-put-fresh-042517000.html"
       },
       {
         "group": "Commodities & crypto",
         "name": "Brent crude",
         "value": "$90.33/bbl",
-        "change": "+7.13%",
+        "change": "+7.1%",
         "asOf": "Dec 31, 2026 settlement; March contract",
         "meaning": "Global oil benchmark; a supply and inflation signal.",
-        "source": "The Circuitry",
-        "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
+        "source": "Reuters via AOL",
+        "url": "https://www.aol.com/articles/renewed-attacks-iran-put-fresh-042517000.html"
       },
       {
         "group": "Commodities & crypto",
-        "name": "Spot gold",
-        "value": "$3,571.76/oz",
-        "change": "+1.3%",
-        "asOf": "Dec 31, 2026, 12:17 am ET; spot intraday",
-        "meaning": "Non-yielding safe-haven asset; also sensitive to real yields and the dollar.",
-        "source": "Canadian Mining Report, citing Reuters",
-        "url": "https://www.canadianminingreport.com/blog/overnight-markets-december-31-2026-copper-surges-on-new-us-tariff-oil-rebounds-on-iran-strike-report-and-asia-ends-the-year"
+        "name": "Gold futures",
+        "value": "$3,596.70/oz",
+        "change": "+1.79%",
+        "asOf": "Dec 31, 2026 settlement; COMEX February contract",
+        "meaning": "Non-yielding safe-haven asset; also sensitive to real yields and the dollar. Futures differ slightly from spot.",
+        "source": "FinanceFeeds",
+        "url": "https://financefeeds.com/gold-price-today-3579-saturday-week-ahead-iran-strikes-before-sunday-open-bull-3802-bear-3515/"
       },
       {
         "group": "Commodities & crypto",
         "name": "Bitcoin",
-        "value": "About $49,400",
-        "change": "−2.9% over 24 hours",
-        "asOf": "Jan 1, 2027, about 8:10 am ET",
-        "meaning": "Trades continuously; unlike US equities, it does not close for Christmas.",
-        "source": "The Company Chronicle",
-        "url": "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027"
+        "value": "$46,890",
+        "change": "−4.62% over 24 hours",
+        "asOf": "Jan 2, 2027, 1:00 am ET quote",
+        "meaning": "Trades continuously, including weekends and holidays, so it can react before stocks do.",
+        "source": "CoinCodex",
+        "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
       }
     ],
     "watch": [
       {
         "date": "Jan 4, 2027",
-        "event": "US stock markets reopen at 9:30 am ET after the New Year holiday.",
-        "url": "https://www.nyse.com/trade/hours-calendars?os=os%2F"
+        "event": "US stock markets reopen at 9:30 am ET, the first regular session since the strikes on Iran.",
+        "url": "https://nyse.com/trade/hours-calendars"
       },
       {
         "date": "Jan 5, 2027",
@@ -235,15 +258,15 @@
       },
       {
         "date": "Jan 8, 2027",
-        "event": "December employment report at 8:30 am ET; compare payrolls and unemployment with November.",
+        "event": "December employment report at 8:30 am ET; November showed a 6,000 payroll decline.",
         "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
       },
       {
-        "date": "Jan 26–27, 2027",
-        "event": "Next Federal Reserve policy meeting.",
-        "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-detail-debate-over-110136021.html"
+        "date": "Jan 13, 2027",
+        "event": "December CPI at 8:30 am ET; compare core CPI with 2.9% in November.",
+        "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
       }
     ],
-    "interview": "In 30 seconds, explain how a jump in oil can push Treasury yields up and growth stocks down. Then calculate: $100 received in 10 years is worth $66.40 today at 4.18% and $60.18 at 5.21%, a decline of $6.22."
+    "interview": "In 30 seconds, explain the difference between a percent change and a basis point. Then calculate: the 10-year yield rose from 5.06% to 5.21%. That is 15 basis points, or about a 3.0% relative increase in the yield itself. For a bond with a duration of 8, the price falls by roughly 8 × 0.15% = 1.2%."
   }
 }
